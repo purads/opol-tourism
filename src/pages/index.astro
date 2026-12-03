@@ -21,7 +21,7 @@ const asset = (path) => `${base}${path}`;
 
     <section class="section news-section" id="news"><div class="container">
       <div class="section-heading"><div><span class="eyebrow">From the municipality</span><h2>News &amp; Updates</h2><p>Get the latest updates and headlines from Opol, Misamis Oriental, anytime and anywhere.</p></div><a class="text-link" href="#news">Read more articles <span>↗</span></a></div>
-      <div class="news-grid">{news.map((item, index) => <article class="news-card"><div class="news-image"><img src={asset('public-images/news-placeholder.svg')} alt="" loading="lazy"/><span>0{index + 1}</span></div><div class="news-body"><small>{item[0]}</small><h3>{item[1]}</h3><p>{item[2]}</p><a href="#contact">Read more ↗</a></div></article>)}</div>
+      <div class="news-grid">{news.map((item, index) => <article class="news-card"><div class="news-image"><img src={asset('images/news-placeholder.svg')} alt="" loading="lazy"/><span>0{index + 1}</span></div><div class="news-body"><small>{item[0]}</small><h3>{item[1]}</h3><p>{item[2]}</p><a href="#contact">Read more ↗</a></div></article>)}</div>
     </div></section>
 
     <section class="identity-section" id="municipality"><div class="container identity-inner">
@@ -31,14 +31,14 @@ const asset = (path) => `${base}${path}`;
 
     <section class="section destinations-section" id="destinations"><div class="container">
       <div class="section-heading"><div><span class="eyebrow">Explore our destinations</span><h2>Discover Opol</h2><p>Find your next escape in the natural attractions and local destinations of our municipality.</p></div><a class="text-link" href="#featured">Explore tourism <span>↗</span></a></div>
-      <div class="destination-grid">{places.map((place, index) => <a class="destination-card" href="#featured"><img src={asset('public-images/destination-placeholder.svg')} alt="" loading="lazy"/><span>0{index + 1}</span><strong>{place[0]}</strong><small>{place[1]}</small></a>)}</div>
+      <div class="destination-grid">{places.map((place, index) => <a class="destination-card" href="#featured"><img src={asset('images/destination-placeholder.svg')} alt="" loading="lazy"/><span>0{index + 1}</span><strong>{place[0]}</strong><small>{place[1]}</small></a>)}</div>
     </div></section>
 
     <section class="featured" id="featured"><div class="featured-copy"><span class="eyebrow light">Wonderful Opol</span><h2>Sikyop Falls</h2><p>Sitio Megdaha, Brgy. Tingalan</p><a class="button" href="#contact">Discover our destinations <span>↗</span></a></div></section>
 
     <section class="section events-section" id="events"><div class="container">
       <div class="section-heading"><div><span class="eyebrow">Save the date</span><h2>Upcoming Events</h2><p>Celebrate the people, culture, and community spirit of Opol.</p></div><a class="text-link" href="#events">Read more articles <span>↗</span></a></div>
-      <div class="events-grid">{events.map((event, index) => <article class="event-card"><div class="event-image"><img src={asset('public-images/news-placeholder.svg')} alt="" loading="lazy"/><span>0{index + 1}</span></div><div class="event-info"><small>{event[0]}</small><h3>{event[1]}</h3><p>{event[2]}</p></div></article>)}</div>
+      <div class="events-grid">{events.map((event, index) => <article class="event-card"><div class="event-image"><img src={asset('images/news-placeholder.svg')} alt="" loading="lazy"/><span>0{index + 1}</span></div><div class="event-info"><small>{event[0]}</small><h3>{event[1]}</h3><p>{event[2]}</p></div></article>)}</div>
     </div></section>
   </main>
   <footer id="contact" class="site-footer"><div class="footer-main container">
