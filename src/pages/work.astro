@@ -1,0 +1,18 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import SectionLabel from '../components/SectionLabel.astro';
+const base = import.meta.env.BASE_URL;
+const projects = [
+  {n:'01',name:'Goodthings Market',type:'Brand strategy · E-commerce · Digital',class:'visual-one',tag:'A brighter kind of everyday'},
+  {n:'02',name:'Form & Feeling',type:'Identity · Art direction',class:'visual-two',tag:'Design with a human touch'},
+  {n:'03',name:'Shift Mobility',type:'Digital experience · Product design',class:'visual-three',tag:'A new way to move'},
+  {n:'04',name:'Open Field',type:'Campaign · Creative direction',class:'visual-four',tag:'Room to think differently'}
+];
+---
+<SiteLayout title="Selected Work — Northstar Studio">
+  <section class="page-hero section-wrap"><SectionLabel number="01">OUR WORK</SectionLabel><h1>Good work<br /><span>speaks.</span></h1><p>A selection of collaborations, experiments, and ideas brought to life.</p></section>
+  <section class="work-section section-wrap inner-work"><div class="project-grid">
+    {projects.map((p) => <a class="project-card" href={`${base}contact/`}><div class:list={['project-visual',p.class]}><span class="project-number">{p.n}</span>{p.class==='visual-one'?<div class="mock-browser"><div class="browser-bar"><i></i><i></i><i></i><span>goodthings.co</span></div><div class="browser-content"><small>THE EVERYDAY, REIMAGINED</small><strong>Good things<br /><em>grow here.</em></strong><div class="mock-blob"></div></div></div>:null}{p.class==='visual-two'?<div class="poster-type">FORM<br /><i>FOLLOWS</i><br />FEELING.</div>:null}{p.class==='visual-three'?<div class="orbit-type">SHIFT<span>↗</span></div>:null}{p.class==='visual-four'?<div class="field-type">OPEN<br /><i>FIELD.</i></div>:null}</div><div class="project-caption"><div><h3>{p.name}</h3><p>{p.type}</p></div><span>↗</span></div></a>)}
+  </div></section>
+  <section class="contact-band"><div><span class="mono-label">YOUR PROJECT COULD BE NEXT</span><h2>Let's make<br /><i>it happen.</i></h2></div><a class="contact-circle" href={`${base}contact/`}>Start a<br />conversation <b>↗</b></a></section>
+</SiteLayout>

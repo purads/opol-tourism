@@ -1,9 +1,0 @@
----
-const { place, index, imageSrc } = Astro.props;
----
-<a class="destination-card" href="#featured">
-  <img src={imageSrc} alt="" loading="lazy" />
-  <span>{String(index + 1).padStart(2, '0')}</span>
-  <strong>{place[0]}</strong>
-  <small>{place[1]}</small>
-</a>

@@ -1,27 +1,33 @@
-# Opol Tourism
+# Northstar — Astro Starter
 
-Astro website for the Municipality of Opol, Misamis Oriental.
+A clean, multi-page creative studio website built with Astro.
 
-## Development
+## Requirements
 
-Requirements: Node.js 22 or newer.
+- Node.js 22+
+
+## Getting started
 
 ```sh
 npm install
 npm run dev
 ```
 
-## Production build
+## Build
 
 ```sh
 npm run build
 npm run preview
 ```
 
-The `predev` and `prebuild` lifecycle scripts copy supported original assets
-from `sources/` into `public/sources/` before Astro runs. This keeps the
-original uploads in one place while making them available to Astro both locally
-and in GitHub Actions. Generated copies in `public/sources/` are ignored by Git.
+The production site is configured for GitHub Pages at:
+https://purads.github.io/opol-tourism/
 
-The GitHub Pages deployment is configured for
-`https://purads.github.io/opol-tourism/`.
+## Project structure
+
+- `src/layouts/` — shared page shell and metadata
+- `src/components/` — reusable header, footer, and UI components
+- `src/pages/` — Astro routes
+- `src/styles/` — global design system and responsive styles
+
+This is a fresh Astro project. It does not use the previous tourism website's components, styles, content, or uploaded assets.

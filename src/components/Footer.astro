@@ -1,0 +1,11 @@
+---
+const base = import.meta.env.BASE_URL;
+---
+<footer class="site-footer">
+  <div class="footer-top">
+    <div><a class="wordmark footer-wordmark" href={base}><span class="wordmark-symbol">✳</span>northstar<span class="wordmark-period">.</span></a><p>Good ideas deserve<br />to go somewhere.</p></div>
+    <div class="footer-links"><span class="mono-label">EXPLORE</span><a href={`${base}work/`}>Selected work</a><a href={`${base}services/`}>What we do</a><a href={`${base}about/`}>Who we are</a><a href={`${base}contact/`}>Get in touch</a></div>
+    <div class="footer-links"><span class="mono-label">SAY HELLO</span><a href="mailto:hello@northstar.studio">hello@northstar.studio ↗</a><span>Independent by design.</span></div>
+  </div>
+  <div class="footer-bottom"><span>© {new Date().getFullYear()} Northstar Studio</span><span>MADE WITH INTENTION <b>✳</b></span><a href="#top">BACK TO TOP ↑</a></div>
+</footer>
