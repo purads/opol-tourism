@@ -1,5 +1,16 @@
 ---
 import '../styles/global.css';
-const {title='Opol Tourism | Municipality of Opol'}=Astro.props;
+const { title = 'Municipality of Opol | Tourism, News & Community' } = Astro.props;
+const description = 'Discover Opol, Misamis Oriental — its people, destinations, community stories, events, and local attractions.';
 ---
-<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Discover Opol, Misamis Oriental."><title>{title}</title></head><body><slot/></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#bd2026" />
+    <title>{title}</title>
+  </head>
+  <body><slot /></body>
+</html>
