@@ -11,8 +11,8 @@ const asset = (path) => `${base}${path}`;
   <Header />
   <main>
     <section class="hero" id="home" aria-label="Discover Opol">
-      <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster={asset('images/boardwalk-poster.jpg')}>
-        <source src={asset('video/opol-boardwalk-loop.mp4')} type="video/mp4" />
+      <video class="hero-video" autoplay muted loop playsinline preload="metadata">
+        <source src={asset('sources/DRONE-BOARDWALK-CHRISTMAS-TREE.mp4')} type="video/mp4" />
       </video>
       <div class="hero-shade"></div>
       <div class="hero-copy"><span class="eyebrow">Misamis Oriental · Philippines</span><h1>Discover the beauty<br/>of <em>Opol.</em></h1><p>Experience our places, culture, and the warm hospitality of our community.</p><a class="button" href="#destinations">Explore Opol <span>↗</span></a></div>
@@ -21,29 +21,29 @@ const asset = (path) => `${base}${path}`;
 
     <section class="section news-section" id="news"><div class="container">
       <div class="section-heading"><div><span class="eyebrow">From the municipality</span><h2>News &amp; Updates</h2><p>Get the latest updates and headlines from Opol, Misamis Oriental, anytime and anywhere.</p></div><a class="text-link" href="#news">Read more articles <span>↗</span></a></div>
-      <div class="news-grid">{news.map((item, index) => <article class="news-card"><div class="news-image"><img src={asset('images/news-placeholder.svg')} alt="" loading="lazy"/><span>0{index + 1}</span></div><div class="news-body"><small>{item[0]}</small><h3>{item[1]}</h3><p>{item[2]}</p><a href="#contact">Read more ↗</a></div></article>)}</div>
+      <div class="news-grid">{news.map((item, index) => <article class="news-card"><div class="news-image"><img src={asset('public-images/news-placeholder.svg')} alt="" loading="lazy"/><span>0{index + 1}</span></div><div class="news-body"><small>{item[0]}</small><h3>{item[1]}</h3><p>{item[2]}</p><a href="#contact">Read more ↗</a></div></article>)}</div>
     </div></section>
 
     <section class="identity-section" id="municipality"><div class="container identity-inner">
-      <div class="identity-seal"><img src={asset('images/opol-seal.webp')} alt="Municipality of Opol official seal"/></div>
+      <div class="identity-seal"><img src={asset('sources/Municipality of Opol Logo.png')} alt="Municipality of Opol official seal"/></div>
       <div class="identity-copy"><span class="eyebrow light">Municipality of Opol</span><div class="mission-vision"><div><h2>Mission</h2><p>To provide responsive public service and empower every community toward inclusive and sustainable progress.</p></div><div><h2>Vision</h2><p>A progressive, resilient, and thriving Municipality of Opol, rooted in a strong and united community.</p></div></div></div>
     </div></section>
 
     <section class="section destinations-section" id="destinations"><div class="container">
       <div class="section-heading"><div><span class="eyebrow">Explore our destinations</span><h2>Discover Opol</h2><p>Find your next escape in the natural attractions and local destinations of our municipality.</p></div><a class="text-link" href="#featured">Explore tourism <span>↗</span></a></div>
-      <div class="destination-grid">{places.map((place, index) => <a class="destination-card" href="#featured"><img src={asset('images/destination-placeholder.svg')} alt="" loading="lazy"/><span>0{index + 1}</span><strong>{place[0]}</strong><small>{place[1]}</small></a>)}</div>
+      <div class="destination-grid">{places.map((place, index) => <a class="destination-card" href="#featured"><img src={asset('public-images/destination-placeholder.svg')} alt="" loading="lazy"/><span>0{index + 1}</span><strong>{place[0]}</strong><small>{place[1]}</small></a>)}</div>
     </div></section>
 
-    <section class="featured" id="featured" style={`--featured-image: url('${asset('images/boardwalk-poster.jpg')}')`}><div class="featured-copy"><span class="eyebrow light">Wonderful Opol</span><h2>Sikyop Falls</h2><p>Sitio Megdaha, Brgy. Tingalan</p><a class="button" href="#contact">Discover our destinations <span>↗</span></a></div></section>
+    <section class="featured" id="featured"><div class="featured-copy"><span class="eyebrow light">Wonderful Opol</span><h2>Sikyop Falls</h2><p>Sitio Megdaha, Brgy. Tingalan</p><a class="button" href="#contact">Discover our destinations <span>↗</span></a></div></section>
 
     <section class="section events-section" id="events"><div class="container">
       <div class="section-heading"><div><span class="eyebrow">Save the date</span><h2>Upcoming Events</h2><p>Celebrate the people, culture, and community spirit of Opol.</p></div><a class="text-link" href="#events">Read more articles <span>↗</span></a></div>
-      <div class="events-grid">{events.map((event, index) => <article class="event-card"><div class="event-image"><img src={asset('images/news-placeholder.svg')} alt="" loading="lazy"/><span>0{index + 1}</span></div><div class="event-info"><small>{event[0]}</small><h3>{event[1]}</h3><p>{event[2]}</p></div></article>)}</div>
+      <div class="events-grid">{events.map((event, index) => <article class="event-card"><div class="event-image"><img src={asset('public-images/news-placeholder.svg')} alt="" loading="lazy"/><span>0{index + 1}</span></div><div class="event-info"><small>{event[0]}</small><h3>{event[1]}</h3><p>{event[2]}</p></div></article>)}</div>
     </div></section>
   </main>
   <footer id="contact" class="site-footer"><div class="footer-main container">
-    <div class="footer-brand"><img src={asset('images/opol-seal.webp')} alt="Municipality of Opol seal"/><div><small>Republic of the Philippines</small><strong>Municipality of Opol</strong><span>Province of Misamis Oriental</span></div></div>
-    <div class="footer-building"><img src={asset('images/opol-municipal-hall.webp')} alt="Municipal hall of Opol"/></div>
+    <div class="footer-brand"><img src={asset('sources/Municipality of Opol Logo.png')} alt="Municipality of Opol seal"/><div><small>Republic of the Philippines</small><strong>Municipality of Opol</strong><span>Province of Misamis Oriental</span></div></div>
+    <div class="footer-building"><img src={asset('sources/HOR.png')} alt="Illustration of the municipal hall of Opol"/></div>
     <div class="hotlines"><span class="eyebrow light">Here to help</span><h2>Emergency Hotlines</h2><p>For emergencies and public assistance, please contact the appropriate municipal office.</p><a href="tel:911">Emergency hotline: <strong>911</strong></a><a href="https://opolmisor.gov.ph/" target="_blank" rel="noreferrer">Official municipal website ↗</a></div>
   </div><div class="footer-bottom"><span>© {new Date().getFullYear()} Municipality of Opol. All rights reserved.</span><span>Managed and maintained by the Municipal Information Office</span></div></footer>
 </MainLayout>
