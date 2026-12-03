@@ -1,0 +1,15 @@
+---
+const { item, index, imageSrc } = Astro.props;
+---
+<article class="news-card">
+  <div class="news-image">
+    <img src={imageSrc} alt="" loading="lazy" />
+    <span>{String(index + 1).padStart(2, '0')}</span>
+  </div>
+  <div class="news-body">
+    <small>{item[0]}</small>
+    <h3>{item[1]}</h3>
+    <p>{item[2]}</p>
+    <a href="#contact">Read more ↗</a>
+  </div>
+</article>
