@@ -1,52 +1,91 @@
 ---
 import MainLayout from '../layouts/MainLayout.astro';
 import Header from '../components/Header.astro';
-import NewsCard from '../components/NewsCard.astro';
-import DestinationCard from '../components/DestinationCard.astro';
-import EventCard from '../components/EventCard.astro';
-import { news, places, events } from '../data/site.js';
-
 const base = import.meta.env.BASE_URL;
 const asset = (path) => `${base}${path}`;
+const destinations = [
+  { number: '01', name: 'Sikyop Falls', type: 'Nature & adventure', detail: 'A refreshing escape tucked into the green landscapes of Opol.', style: 'falls' },
+  { number: '02', name: 'Abaga Falls', type: 'Nature & adventure', detail: 'Follow the sound of flowing water and discover a quieter side of Opol.', style: 'river' },
+  { number: '03', name: 'Opol coastline', type: 'Coastal life', detail: 'Slow down, take in the sea breeze, and enjoy the coastal community.', style: 'coast' }
+];
+const stories = [
+  { category: 'Community', title: 'A closer look at the people and places of Opol', date: 'Municipal updates', text: 'Local stories, community programs, and the everyday moments that make Opol feel like home.' },
+  { category: 'Culture', title: 'Celebrate the traditions that bring us together', date: 'Culture & heritage', text: 'Discover the people, celebrations, and shared traditions that shape our municipality.' },
+  { category: 'What’s on', title: 'Make room for your next Opol experience', date: 'Events & activities', text: 'Keep an eye on community gatherings, local activities, and announcements.' }
+];
 ---
-<MainLayout title="Municipality of Opol | Tourism, News & Community">
-  <div class="topline"><span>Republic of the Philippines · Province of Misamis Oriental</span><span>Welcome to the Municipality of Opol</span></div>
+<MainLayout>
+  <div class="announcement"><span>Province of Misamis Oriental</span><span>Welcome to Opol <i>✳</i></span></div>
   <Header />
   <main>
-    <section class="hero" id="home" aria-label="Discover Opol">
-      <video class="hero-video" autoplay muted loop playsinline preload="metadata">
+    <section class="hero" id="home">
+      <video class="hero-media" autoplay muted loop playsinline preload="metadata" poster={asset('sources/White House.png')}>
         <source src={asset('sources/DRONE-BOARDWALK-CHRISTMAS-TREE.mp4')} type="video/mp4" />
       </video>
-      <div class="hero-shade"></div>
-      <div class="hero-copy"><span class="eyebrow">Misamis Oriental · Philippines</span><h1>Discover the beauty<br/>of <em>Opol.</em></h1><p>Experience our places, culture, and the warm hospitality of our community.</p><a class="button" href="#destinations">Explore Opol <span>↗</span></a></div>
-      <span class="hero-location">OPOL · MISAMIS ORIENTAL</span>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <span class="kicker"><i></i> A coastal town in Misamis Oriental</span>
+        <h1>Find your<br />own <em>Opol.</em></h1>
+        <p>Where the sea meets green landscapes, local stories, and the warmth of a close-knit community.</p>
+        <a class="round-link" href="#places"><span>Explore the town</span><b>↓</b></a>
+      </div>
+      <div class="hero-side-note">8°29' N &nbsp; 124°34' E <span></span> PHILIPPINES</div>
+      <div class="hero-bottom"><span>DISCOVER · EXPERIENCE · BELONG</span><span>SCROLL TO EXPLORE ↓</span></div>
     </section>
 
-    <section class="section news-section" id="news"><div class="container">
-      <div class="section-heading"><div><span class="eyebrow">From the municipality</span><h2>News &amp; Updates</h2><p>Get the latest updates and headlines from Opol, Misamis Oriental, anytime and anywhere.</p></div><a class="text-link" href="#news">Read more articles <span>↗</span></a></div>
-      <div class="news-grid">{news.map((item, index) => <NewsCard item={item} index={index} imageSrc={asset('images/news-placeholder.svg')} />)}</div>
-    </div></section>
+    <section class="intro section-pad" id="story">
+      <div class="section-index"><span>01 / THE PLACE</span><span class="index-line"></span></div>
+      <div class="intro-grid">
+        <div class="intro-heading"><p class="eyebrow">A little place with a lot to offer</p><h2>More than a<br /><em>destination.</em></h2></div>
+        <div class="intro-copy"><p class="lead">Opol is a place shaped by its coastline, its natural beauty, and—most of all—its people.</p><p>Just outside the heart of Cagayan de Oro, our municipality invites you to discover peaceful corners, local experiences, and the simple joy of feeling welcome.</p><a class="under-link" href="#visit">Get to know Opol <span>↗</span></a></div>
+      </div>
+      <div class="intro-visual">
+        <img src={asset('sources/White House.png')} alt="A view of a local landmark in Opol" loading="lazy" />
+        <div class="visual-note"><span>THE SPIRIT OF OPOL</span><strong>Rooted in community.<br />Open to discovery.</strong></div>
+        <div class="visual-stamp">MISAMIS<br />ORIENTAL <b>✳</b></div>
+      </div>
+    </section>
 
-    <section class="identity-section" id="municipality"><div class="container identity-inner">
-      <div class="identity-seal"><img src={asset('sources/Municipality of Opol Logo.png')} alt="Municipality of Opol official seal"/></div>
-      <div class="identity-copy"><span class="eyebrow light">Municipality of Opol</span><div class="mission-vision"><div><h2>Mission</h2><p>To provide responsive public service and empower every community toward inclusive and sustainable progress.</p></div><div><h2>Vision</h2><p>A progressive, resilient, and thriving Municipality of Opol, rooted in a strong and united community.</p></div></div></div>
-    </div></section>
+    <section class="places section-pad" id="places">
+      <div class="section-index"><span>02 / GO EXPLORE</span><span class="index-line"></span></div>
+      <div class="section-title-row"><div><p class="eyebrow">Take the scenic route</p><h2>Places to <em>remember.</em></h2></div><p class="section-aside">From refreshing waterfalls to the coast, find a reason to take the longer way around.</p></div>
+      <div class="destination-grid">
+        {destinations.map((place) => <a class="destination-card" href="#visit">
+          <div class:list={['destination-art', place.style]}>
+            {place.style === 'falls' ? <span class="art-sun"></span> : null}
+            <span class="art-label">{place.number} — OPOL, MISAMIS ORIENTAL</span>
+          </div>
+          <div class="destination-meta"><div><small>{place.type}</small><h3>{place.name}</h3></div><span class="arrow-circle">↗</span></div>
+          <p>{place.detail}</p>
+        </a>)}
+      </div>
+    </section>
 
-    <section class="section destinations-section" id="destinations"><div class="container">
-      <div class="section-heading"><div><span class="eyebrow">Explore our destinations</span><h2>Discover Opol</h2><p>Find your next escape in the natural attractions and local destinations of our municipality.</p></div><a class="text-link" href="#featured">Explore tourism <span>↗</span></a></div>
-      <div class="destination-grid">{places.map((place, index) => <DestinationCard place={place} index={index} imageSrc={asset('images/destination-placeholder.svg')} />)}</div>
-    </div></section>
+    <section class="quote-band">
+      <div class="quote-mark">“</div>
+      <p>Come for the scenery.<br /><em>Stay for the feeling.</em></p>
+      <span>A LITTLE OF WHAT MAKES OPOL, OPOL</span>
+    </section>
 
-    <section class="featured" id="featured"><div class="featured-copy"><span class="eyebrow light">Wonderful Opol</span><h2>Sikyop Falls</h2><p>Sitio Megdaha, Brgy. Tingalan</p><a class="button" href="#contact">Discover our destinations <span>↗</span></a></div></section>
+    <section class="updates section-pad" id="updates">
+      <div class="section-index"><span>03 / THE LATEST</span><span class="index-line"></span></div>
+      <div class="section-title-row"><div><p class="eyebrow">Notes from our community</p><h2>Life in <em>Opol.</em></h2></div><p class="section-aside">Stories, announcements, and things happening around our municipality.</p></div>
+      <div class="story-grid">
+        {stories.map((story, i) => <article class="story-card">
+          <div class:list={['story-art', `story-art-${i + 1}`]}><span>0{i + 1}</span><b>{story.category}</b></div>
+          <div class="story-content"><small>{story.date}</small><h3>{story.title}</h3><p>{story.text}</p><a href="#visit">Discover more <span>↗</span></a></div>
+        </article>)}
+      </div>
+    </section>
 
-    <section class="section events-section" id="events"><div class="container">
-      <div class="section-heading"><div><span class="eyebrow">Save the date</span><h2>Upcoming Events</h2><p>Celebrate the people, culture, and community spirit of Opol.</p></div><a class="text-link" href="#events">Read more articles <span>↗</span></a></div>
-      <div class="events-grid">{events.map((event, index) => <EventCard event={event} index={index} imageSrc={asset('images/news-placeholder.svg')} />)}</div>
-    </div></section>
+    <section class="visit" id="visit">
+      <div class="visit-image"><img src={asset('sources/HOR.png')} alt="Municipal hall illustration" loading="lazy" /></div>
+      <div class="visit-content"><p class="eyebrow light">Your next stop</p><h2>We'll see you<br /><em>in Opol.</em></h2><p>Whether you're here to explore, connect, or simply enjoy the day, there's always a warm welcome waiting.</p><a class="visit-button" href="https://opolmisor.gov.ph/" target="_blank" rel="noreferrer">Visit the municipal website <span>↗</span></a></div>
+      <div class="visit-seal"><img src={asset('sources/Municipality of Opol Logo.png')} alt="Municipality of Opol seal" /></div>
+    </section>
   </main>
-  <footer id="contact" class="site-footer"><div class="footer-main container">
-    <div class="footer-brand"><img src={asset('sources/Municipality of Opol Logo.png')} alt="Municipality of Opol seal"/><div><small>Republic of the Philippines</small><strong>Municipality of Opol</strong><span>Province of Misamis Oriental</span></div></div>
-    <div class="footer-building"><img src={asset('sources/HOR.png')} alt="Illustration of the municipal hall of Opol"/></div>
-    <div class="hotlines"><span class="eyebrow light">Here to help</span><h2>Emergency Hotlines</h2><p>For emergencies and public assistance, please contact the appropriate municipal office.</p><a href="tel:911">Emergency hotline: <strong>911</strong></a><a href="https://opolmisor.gov.ph/" target="_blank" rel="noreferrer">Official municipal website ↗</a></div>
-  </div><div class="footer-bottom"><span>© {new Date().getFullYear()} Municipality of Opol. All rights reserved.</span><span>Managed and maintained by the Municipal Information Office</span></div></footer>
+  <footer class="footer">
+    <div class="footer-top"><a class="footer-brand" href={base}><img src={asset('sources/Municipality of Opol Logo.png')} alt="" /><span><strong>OPOL</strong><small>Misamis Oriental</small></span></a><p>Discover the beauty of a place<br />that feels like it knows you.</p><a class="back-top" href="#home">Back to top ↑</a></div>
+    <div class="footer-bottom"><span>© {new Date().getFullYear()} Municipality of Opol, Misamis Oriental</span><span>REPUBLIC OF THE PHILIPPINES</span></div>
+  </footer>
 </MainLayout>

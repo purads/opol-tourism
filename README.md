@@ -1,10 +1,10 @@
-# Opol Tourism
+# Discover Opol
 
-Astro website for the Municipality of Opol, Misamis Oriental.
+A fresh Astro tourism website for the Municipality of Opol, Misamis Oriental.
 
 ## Development
 
-Requirements: Node.js 22 or newer.
+Requires Node.js 22 or newer.
 
 ```sh
 npm install
@@ -18,10 +18,8 @@ npm run build
 npm run preview
 ```
 
-The `predev` and `prebuild` lifecycle scripts copy supported original assets
-from `sources/` into `public/sources/` before Astro runs. This keeps the
-original uploads in one place while making them available to Astro both locally
-and in GitHub Actions. Generated copies in `public/sources/` are ignored by Git.
+The original images and video remain in `sources/`. The predev and prebuild
+scripts copy supported assets into `public/sources/` so Astro can serve them
+locally and include them in the production build.
 
-The GitHub Pages deployment is configured for
-`https://purads.github.io/opol-tourism/`.
+GitHub Pages: https://purads.github.io/opol-tourism/
