@@ -26,6 +26,10 @@ jobs:
           node-version: 22
       - name: Install dependencies
         run: npm install
+      - name: Copy source assets into Astro public directory
+        run: |
+          mkdir -p public/sources
+          cp sources/*.png sources/*.mp4 public/sources/
       - name: Build Astro site
         run: npm run build
       - name: Upload Pages artifact
