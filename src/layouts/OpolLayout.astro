@@ -1,0 +1,17 @@
+---
+import '../styles/global.css';
+const { title = 'Municipality of Opol | Province of Misamis Oriental' } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#bd171b" />
+    <meta name="description" content="Official website layout of the Municipality of Opol, Province of Misamis Oriental." />
+    <title>{title}</title>
+  </head>
+  <body>
+    <main class="page-shell"><slot /></main>
+  </body>
+</html>

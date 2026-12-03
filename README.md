@@ -1,33 +1,7 @@
-# Northstar — Astro Starter
+# Municipality of Opol — homepage recreation
 
-A clean, multi-page creative studio website built with Astro.
+Astro recreation of the supplied homepage reference. The eight section PNGs in `toclone/` are treated as the source of truth and are rendered in their original order, preserving the visible wording, typography, imagery, spacing, and section boundaries without inventing mobile-specific rearrangements.
 
-## Requirements
+The reference supplied is a single desktop layout at 883px wide. Responsive behavior is therefore conservative: each complete section scales proportionally to the available width. A separate mobile layout cannot be verified from the supplied reference.
 
-- Node.js 22+
-
-## Getting started
-
-```sh
-npm install
-npm run dev
-```
-
-## Build
-
-```sh
-npm run build
-npm run preview
-```
-
-The production site is configured for GitHub Pages at:
-https://purads.github.io/opol-tourism/
-
-## Project structure
-
-- `src/layouts/` — shared page shell and metadata
-- `src/components/` — reusable header, footer, and UI components
-- `src/pages/` — Astro routes
-- `src/styles/` — global design system and responsive styles
-
-This is a fresh Astro project. It does not use the previous tourism website's components, styles, content, or uploaded assets.
+Run `npm install`, `npm run dev`, and `npm run build`.
