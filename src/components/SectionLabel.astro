@@ -1,4 +1,4 @@
 ---
-const { number, children } = Astro.props;
+const { number } = Astro.props;
 ---
-<div class="section-label"><span>{number} /</span><span>{children}</span><i></i></div>
+<div class="section-label"><span>{number} /</span><span><slot /></span><i></i></div>
