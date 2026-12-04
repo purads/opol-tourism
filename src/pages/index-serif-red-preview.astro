@@ -503,6 +503,73 @@ dialog{width:min(1080px,calc(100vw - 40px));border:1px solid #bfa77f;border-radi
 [data-theme="dark"] .modal-content .program .objective{color:#e8ddd4}
 [data-theme="dark"] .modal-content .program .objective small{color:#d99b96}
 
+
+/* Explicit spacing override for the actual dialog markup */
+#details .modal-content > section.programs{
+ display:block;
+ margin:38px 0 12px !important;
+ padding:28px 30px 30px !important;
+ border:1px solid #d8cbb9 !important;
+ border-radius:4px;
+}
+#details .modal-content > section.programs > .program-head{
+ margin:0 0 22px !important;
+ padding:0 0 12px;
+ border-bottom:1px solid #ded3c5;
+}
+#details #program-list{
+ display:grid;
+ gap:14px;
+}
+#details #program-list > details.program{
+ display:block;
+ margin:0 !important;
+ padding:0 18px !important;
+ min-height:72px;
+ border:1px solid #d8cbb9 !important;
+ border-radius:4px;
+ background:rgba(255,252,247,.88) !important;
+}
+#details #program-list > details.program > summary{
+ display:grid;
+ grid-template-columns:28px minmax(0,1fr) 30px;
+ align-items:center;
+ gap:14px;
+ min-height:70px;
+ padding:16px 0 !important;
+ cursor:pointer;
+}
+#details #program-list > details.program > summary b{
+ font-size:16px;
+ line-height:1.65;
+}
+#details #program-list > details.program > summary i{
+ display:grid;
+ place-items:center;
+ width:28px;height:28px;
+ border:1px solid #bda995;
+ border-radius:50%;
+ background:#f7f1e8;
+}
+#details #program-list > details.program:hover{
+ border-color:#9b6a61 !important;
+ background:#fffaf3 !important;
+ box-shadow:0 5px 14px rgba(69,49,31,.09);
+}
+@media(max-width:760px){
+ #details .modal-content > section.programs{margin-top:28px !important;padding:20px 15px 22px !important}
+ #details .modal-content > section.programs > .program-head{margin-bottom:15px !important}
+ #details #program-list{gap:10px}
+ #details #program-list > details.program{padding:0 11px !important;min-height:60px}
+ #details #program-list > details.program > summary{grid-template-columns:22px minmax(0,1fr) 28px;gap:10px;min-height:58px;padding:13px 0 !important}
+ #details #program-list > details.program > summary b{font-size:15px;line-height:1.55}
+}
+[data-theme="dark"] #details .modal-content > section.programs{border-color:#55483e !important}
+[data-theme="dark"] #details .modal-content > section.programs > .program-head{border-color:#55483e}
+[data-theme="dark"] #details #program-list > details.program{background:rgba(49,41,36,.9) !important;border-color:#655448 !important}
+[data-theme="dark"] #details #program-list > details.program > summary b{color:#f0e7df}
+[data-theme="dark"] #details #program-list > details.program:hover{background:rgba(64,49,42,.98) !important;border-color:#b16a68 !important}
+
 </style>
   </head>
   <body>
