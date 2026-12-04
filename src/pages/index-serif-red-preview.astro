@@ -227,7 +227,8 @@ dialog{width:min(1020px,calc(100vw - 40px));max-width:none;max-height:88vh;paddi
 .pillar:hover,.pillar:focus-visible{transform:translateY(-12px);background:linear-gradient(180deg,#fff9 0%,#ffffff35 55%,#b18d5c25 100%);filter:drop-shadow(0 15px 13px #39261935)}
 .pillar:hover .column,.pillar:focus-visible .column{transform:translateY(-3px) scale(1.065);filter:drop-shadow(10px 16px 12px #38271845) brightness(1.08)}
 .pillar:hover .column .shaft b,.pillar:focus-visible .column .shaft b{transform:scale(1.12);text-shadow:0 3px 10px #fff9}
-.column .shaft b{transition:transform .35s ease,text-shadow .35s ease}
+.column .shaft b{transition:transform .35s ease,text-shadow .35s ease;visibility:hidden}
+#modal-symbol{visibility:hidden}
 .pillar:hover .explore,.pillar:focus-visible .explore{letter-spacing:1.8px;color:#5c1720}
 .pillar:hover .explore b,.pillar:focus-visible .explore b{display:inline-block;transform:rotate(45deg) scale(1.2)}
 .explore,.explore b{transition:all .3s ease}
