@@ -1,7 +1,11 @@
 {
   "name": "opol-tourism",
+  "private": true,
   "type": "module",
-  "version": "0.0.1",
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=22.0.0"
+  },
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
@@ -10,6 +14,6 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "*"
+    "astro": "5.16.6"
   }
 }
