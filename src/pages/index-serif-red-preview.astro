@@ -325,6 +325,28 @@ dialog{width:min(1080px,calc(100vw - 40px));border:1px solid #bfa77f;border-radi
   .pillar-heading-right .pillar-brand b{color:#bd171b}
   .pillar-heading-right>p{max-width:390px;margin:0;color:#665d54;font:16px/1.55 Georgia,"Times New Roman",serif}
   @media(max-width:760px){.pillar-heading-layout{grid-template-columns:1fr;gap:24px;margin:20px 0 24px}.pillar-heading-left h2{font-size:clamp(38px,10vw,50px)}.pillar-heading-right .pillar-brand img{width:48px;height:48px}.pillar-heading-right>p{font-size:14px;line-height:1.65}}
+
+/* Flagship program list: distinct, spacious accordion rows */
+.programs{margin-top:32px}
+.program-head{align-items:center;margin-bottom:16px}
+.program{margin:0 0 9px;padding:0 14px;border:1px solid #e3dbcf;border-radius:3px;background:rgba(255,255,255,.28)}
+.program:last-child{margin-bottom:0;border-bottom:1px solid #e3dbcf}
+.program summary{grid-template-columns:26px minmax(0,1fr) 24px;gap:14px;padding:19px 2px;line-height:1.6}
+.program summary span{font-size:10px;letter-spacing:.8px;color:#94836f}
+.program summary b{font:normal 16px/1.6 Georgia,"Times New Roman",serif;letter-spacing:0;color:#302923}
+.program summary i{font-size:18px;color:#781c25}
+.objective{padding:0 32px 20px 42px}
+.objective p{font-size:14px;line-height:1.85}
+@media(max-width:760px){
+ .programs{margin-top:26px}
+ .program-head{margin-bottom:12px}
+ .program{margin-bottom:8px;padding-inline:10px}
+ .program summary{grid-template-columns:20px minmax(0,1fr) 20px;gap:10px;padding:15px 1px}
+ .program summary b{font-size:15px;line-height:1.55}
+ .objective{padding:0 16px 16px 30px}
+ .objective p{font-size:13px;line-height:1.75}
+}
+
 </style>
   </head>
   <body>
