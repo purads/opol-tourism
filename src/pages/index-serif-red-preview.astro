@@ -451,6 +451,58 @@ dialog{width:min(1080px,calc(100vw - 40px));border:1px solid #bfa77f;border-radi
  .modal-content .program .objective{padding:0 18px 17px 32px}
 }
 
+
+/* Dark mode: pillars and pillar-details modal follow the site theme */
+[data-theme="dark"] .pillars{
+ --ink:#f1e9e2;
+ --paper:#211d1b;
+ --line:#49403a;
+ background-color:#211d1b;
+ background-image:linear-gradient(rgba(25,22,21,.88),rgba(25,22,21,.91)),url('/opol-tourism/images/White%20House.png');
+ color:#f1e9e2;
+}
+[data-theme="dark"] .pillars:before{background:repeating-linear-gradient(0deg,transparent 0 119px,rgba(220,190,160,.045) 120px)}
+[data-theme="dark"] .pillar-heading-left h2,
+[data-theme="dark"] .pillar-heading-right p{color:#f1e9e2}
+[data-theme="dark"] .pillar-heading-left h2 em{color:#d46b70}
+[data-theme="dark"] .pillar-brand{color:#c9b9a9}
+[data-theme="dark"] .pillar-brand img{background:#292320;border-color:#675448}
+[data-theme="dark"] .pillar-stage{background:#211d1b;border-color:#8d2731}
+[data-theme="dark"] .pillar{color:#f1e9e2;border-color:rgba(220,205,185,.22);background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.075))}
+[data-theme="dark"] .pillar-name,
+[data-theme="dark"] .pillar small,
+[data-theme="dark"] .pillar .explore{color:#e8ddd2}
+[data-theme="dark"] .pillar .shaft{filter:brightness(.82) saturate(.8)}
+[data-theme="dark"] .pillar:hover{background:rgba(255,255,255,.09)}
+[data-theme="dark"] dialog#details{background:#211d1b;color:#f1e9e2;border-color:#55473d}
+[data-theme="dark"] .modal-layout aside{background:linear-gradient(180deg,#302824,#26201d);border-color:#51443a;color:#eee4da}
+[data-theme="dark"] .modal-content{background:#211d1b;color:#f1e9e2}
+[data-theme="dark"] .modal-content h2,
+[data-theme="dark"] .modal-content .summary,
+[data-theme="dark"] .two-col section>p:last-child{color:#eee5dc}
+[data-theme="dark"] .descriptor{color:#c2afa0}
+[data-theme="dark"] .two-col{border-color:#4b4039}
+[data-theme="dark"] .two-col section+section{border-color:#4b4039}
+[data-theme="dark"] .modal-content .programs{
+ background-color:#292320;
+ background-image:linear-gradient(rgba(25,22,21,.78),rgba(25,22,21,.82)),url('/opol-tourism/images/White%20House.png');
+ border-color:#55483e;
+}
+[data-theme="dark"] .modal-content .program{
+ background:rgba(49,41,36,.9);
+ border-color:#655448;
+}
+[data-theme="dark"] .modal-content .program summary b{color:#f0e7df}
+[data-theme="dark"] .modal-content .program summary span{color:#c5ad98}
+[data-theme="dark"] .modal-content .program summary i{background:#342a25;color:#e7c9bc;border-color:#786052}
+[data-theme="dark"] .modal-content .program:hover,
+[data-theme="dark"] .modal-content .program[open]{background:rgba(64,49,42,.98);border-color:#b16a68}
+[data-theme="dark"] .modal-content .program:hover summary b{color:#f0b8b5}
+[data-theme="dark"] .modal-content .program:hover summary i,
+[data-theme="dark"] .modal-content .program[open] summary i{background:#a83b43;color:#fff;border-color:#a83b43}
+[data-theme="dark"] .modal-content .program .objective{color:#e8ddd4}
+[data-theme="dark"] .modal-content .program .objective small{color:#d99b96}
+
 </style>
   </head>
   <body>
