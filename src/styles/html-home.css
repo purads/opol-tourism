@@ -1,66 +1,81 @@
-:root{--opol-red:#bd171b;--opol-deep:#a90f13;--opol-ink:#302b29;--opol-serif:Georgia,'Times New Roman',serif}
-.html-home{width:100%;overflow:hidden;background:#fff;color:var(--opol-ink);font-family:Georgia,'Times New Roman',serif}
-.opol-header{min-height:78px;background:#bd171b;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:10px 30px;gap:18px}
-.opol-brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;min-width:310px}
-.opol-seal,.footer-seal{display:block;flex:none;width:52px;height:52px;border:2px solid #fff;border-radius:50%;background-image:url('/opol-tourism/toclone/01-header.png');background-size:852px 74px;background-position:-30px -10px;background-repeat:no-repeat;box-shadow:0 0 0 2px rgba(255,255,255,.35)}
-.opol-brand-copy{display:flex;flex-direction:column;line-height:1.02}
-.opol-brand-copy span{font-size:9px;letter-spacing:.03em}
-.opol-brand-copy strong{font-size:20px;line-height:1.05}
-.opol-brand-copy small{font-size:8px;letter-spacing:.1em}
-.opol-header-right{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
-.opol-social{display:flex;align-items:center;gap:9px;font-family:Arial,sans-serif}
-.opol-social a,.footer-social a{color:#fff;text-decoration:none;font-weight:bold;font-size:14px}
-.opol-social input,.footer-social input{width:126px;height:17px;border:0;border-radius:4px;background:#fff}
-.opol-nav{display:flex;gap:16px;align-items:center}
-.opol-nav a{font-size:11px;color:#fff;text-decoration:none;white-space:nowrap}
-.opol-nav a span{padding-left:4px}
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
+:root{--opol-red:#b71920;--opol-red-dark:#8f1117;--opol-ink:#282522;--opol-muted:#716b66;--opol-paper:#faf8f5;--opol-line:#e9e2dc;--opol-serif:'Playfair Display',Georgia,serif;--opol-sans:'DM Sans',Arial,sans-serif}
+*{box-sizing:border-box}
+.html-home{width:100%;overflow:hidden;background:#fff;color:var(--opol-ink);font-family:var(--opol-sans)}
+.html-home a{transition:color .2s ease,background-color .2s ease,transform .2s ease,box-shadow .2s ease}
+.opol-header{position:relative;z-index:10;min-height:92px;background:var(--opol-red);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:16px clamp(22px,5vw,84px);gap:28px;box-shadow:0 5px 22px #3410121a}
+.opol-brand{display:flex;align-items:center;gap:14px;color:#fff;text-decoration:none;min-width:300px}
+.opol-seal,.footer-seal{display:block;flex:none;width:58px;height:58px;border:2px solid #fff;border-radius:50%;background-image:url('/opol-tourism/toclone/01-header.png');background-size:1100px auto;background-position:-36px -12px;background-repeat:no-repeat;box-shadow:0 0 0 3px #ffffff2b}
+.opol-brand-copy{display:flex;flex-direction:column;line-height:1.05}
+.opol-brand-copy span{font-size:10px;letter-spacing:.11em}
+.opol-brand-copy strong{font-family:var(--opol-serif);font-size:clamp(18px,2vw,25px);line-height:1.08;letter-spacing:.015em}
+.opol-brand-copy small{font-size:9px;letter-spacing:.14em;margin-top:3px}
+.opol-header-right{display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+.opol-social{display:flex;align-items:center;gap:12px;font-family:var(--opol-sans)}
+.opol-social a,.footer-social a{color:#fff;text-decoration:none;font-weight:800;font-size:14px}
+.opol-social a:hover,.footer-social a:hover{opacity:.7}
+.opol-social input,.footer-social input{width:180px;height:28px;border:1px solid #ffffff70;border-radius:4px;background:#fff;padding:4px 9px}
+.opol-nav{display:flex;gap:clamp(14px,2.2vw,32px);align-items:center}
+.opol-nav a{font-size:11px;font-weight:700;letter-spacing:.08em;color:#fff;text-decoration:none;white-space:nowrap}
+.opol-nav a:hover{color:#ffe5d7}
+.opol-nav a span{padding-left:5px}
 .opol-menu-toggle{display:none}
-.html-hero{height:auto;line-height:0}
-.html-hero img{display:block;width:100%;height:auto;max-height:310px;object-fit:cover;object-position:center}
-.section-pad{padding:22px 25px 24px}
-.section-heading{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:20px}
-.section-heading h2{margin:0 0 2px;color:var(--opol-red);font-size:28px;line-height:1.05;font-weight:700}
-.section-heading p{margin:0;font-size:12px}
-.red-button{display:inline-flex;align-items:center;justify-content:center;background:var(--opol-red);color:#fff;text-decoration:none;border-radius:4px;padding:9px 17px;font-size:11px;white-space:nowrap}
-.news-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.news-card{min-width:0;padding:12px;border-radius:9px;background:#fff;box-shadow:0 3px 15px rgba(0,0,0,.16);display:flex;flex-direction:column;min-height:280px}
-.news-photo{height:108px;width:100%;border-radius:2px;background-image:url('/opol-tourism/toclone/03-news-and-updates.png');background-repeat:no-repeat;background-size:852px 381px;flex:none}
-.news-one{background-position:-38px -139px}.news-two{background-position:-237px -139px}.news-three{background-position:-435px -139px}.news-four{background-position:-634px -139px}
-.news-card h3{font-size:13px;line-height:1.02;color:var(--opol-red);margin:10px 0 8px;min-height:44px}
-.news-card time{font:11px Arial,sans-serif;margin:0 0 7px}
-.news-card p{font:11px/1.25 Arial,sans-serif;margin:0 0 8px;flex:1}
-.news-card>a{font-size:10px;color:var(--opol-red);text-decoration:none}
-.municipal-banner{height:171px;display:flex;flex-direction:column;overflow:hidden}
-.banner-top-art,.banner-bottom-art{width:100%;background-repeat:no-repeat;background-size:852px auto}
-.banner-top-art{height:77px;background-image:url('/opol-tourism/toclone/04-municipal-emblem-banner.png');background-position:0 -78px}
-.banner-bottom-art{height:94px;background-image:url('/opol-tourism/toclone/05-tourism-destination-cards.png');background-position:0 0}
-.destination-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;padding:28px 18px 30px;background:#fff}
-.destination-card{height:82px;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;text-decoration:none;border-radius:7px;overflow:hidden;background-image:url('/opol-tourism/toclone/06-featured-destination-sikyop-falls.png');background-repeat:no-repeat;background-size:852px 269px;box-shadow:0 2px 8px rgba(0,0,0,.16)}
-.destination-card span{font-family:Arial,sans-serif;font-weight:900;font-size:15px;line-height:1.05;text-shadow:0 1px 4px #000;max-width:95%;display:none}
-.destination-1{background-position:-20px 0}.destination-2{background-position:-183px 0}.destination-3{background-position:-344px 0}.destination-4{background-position:-506px 0}.destination-5{background-position:-667px 0}
-.featured-destination{height:269px;display:flex;flex-direction:column;overflow:hidden;line-height:0}
-.featured-top{height:161px;flex:none;background-image:url('/opol-tourism/toclone/06-featured-destination-sikyop-falls.png');background-repeat:no-repeat;background-size:852px 269px;background-position:0 -108px}
-.featured-bottom{height:108px;flex:none;background-image:url('/opol-tourism/toclone/07-upcoming-events.png');background-repeat:no-repeat;background-size:852px 238px;background-position:0 0}
-.opol-events{padding-top:22px;padding-bottom:32px}
-.events-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.event-card{min-width:0;border-radius:8px;overflow:hidden;background:#bd171b;box-shadow:0 3px 12px rgba(0,0,0,.17);color:#fff}
-.event-photo{height:116px;background-image:url('/opol-tourism/toclone/08-footer-and-hotlines.png');background-repeat:no-repeat;background-size:852px auto}
-.event-one{background-position:-30px 0}.event-two{background-position:-292px 0}.event-three{background-position:-554px 0}
-.event-caption{padding:7px 10px 8px;position:relative;min-height:45px}
-.event-caption h3{font-size:13px;line-height:1.05;margin:0 64px 3px 0}
-.event-caption a{position:absolute;right:9px;top:9px;color:#fff;font-size:7px;text-decoration:none}
-.event-caption time{display:block;font-size:8px}
-.opol-footer{background:#ad1014;color:#fff}
-.footer-main{min-height:225px;padding:26px 34px 18px;display:grid;grid-template-columns:1.2fr 1fr;gap:22px;align-items:center;position:relative;background:linear-gradient(180deg,#bd171b 0 20%,#a90f13 20% 100%)}
-.footer-identity{text-align:center;align-self:center}
-.footer-seal{width:96px;height:96px;margin:0 auto 5px;background-size:1570px 137px;background-position:-55px -18px;border-width:3px}
-.footer-identity p{font-size:12px;margin:0}
-.footer-identity h2{font-size:24px;line-height:1;margin:0}
-.footer-identity small{font-size:9px;letter-spacing:.1em}
-.emergency-hotlines h2{font-size:21px;font-weight:400;margin:0 0 12px}
-.emergency-hotlines dl{margin:0;font-size:10px}
-.emergency-hotlines dl div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid rgba(255,255,255,.15);padding:2px 0}
+.html-hero{height:clamp(340px,48vw,650px);line-height:0;position:relative;background:#ddd}
+.html-hero:after{content:"";position:absolute;inset:auto 0 0;height:18%;background:linear-gradient(transparent,#17120d35);pointer-events:none}
+.html-hero img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 48%}
+.section-pad{padding:clamp(48px,6vw,84px) clamp(22px,6vw,96px)}
+.section-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin:0 auto 30px;max-width:1440px}
+.section-heading h2{font-family:var(--opol-serif);margin:0 0 8px;color:var(--opol-red);font-size:clamp(29px,3vw,42px);line-height:1.05;font-weight:700;letter-spacing:-.025em}
+.section-heading p{margin:0;color:var(--opol-muted);font-size:14px;line-height:1.6}
+.red-button{display:inline-flex;align-items:center;justify-content:center;background:var(--opol-red);color:#fff;text-decoration:none;border-radius:3px;padding:13px 20px;font-size:10px;font-weight:800;letter-spacing:.09em;white-space:nowrap;box-shadow:0 5px 14px #b7192024}
+.red-button:hover{background:var(--opol-red-dark);transform:translateY(-2px);box-shadow:0 8px 18px #b7192035}
+.opol-news{background:var(--opol-paper)}
+.news-grid{max-width:1440px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.news-card{min-width:0;overflow:hidden;border-radius:7px;background:#fff;border:1px solid var(--opol-line);box-shadow:0 7px 24px #241b1510;display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease}
+.news-card:hover{transform:translateY(-5px);box-shadow:0 15px 32px #241b1520}
+.news-photo{height:clamp(150px,16vw,225px);width:100%;background-image:url('/opol-tourism/toclone/03-news-and-updates.png');background-repeat:no-repeat;background-size:400% auto;background-position-y:0;background-color:#e8e3dd;flex:none}
+.news-one{background-position-x:0%}.news-two{background-position-x:33.333%}.news-three{background-position-x:66.666%}.news-four{background-position-x:100%}
+.news-card h3{font-family:var(--opol-serif);font-size:17px;line-height:1.18;color:var(--opol-red);margin:20px 20px 12px;min-height:60px}
+.news-card time{font-size:11px;font-weight:700;letter-spacing:.04em;color:#8c827a;margin:0 20px 12px}
+.news-card p{font-size:13px;line-height:1.6;color:#5f5954;margin:0 20px 18px;flex:1}
+.news-card>a{font-size:10px;font-weight:800;letter-spacing:.1em;color:var(--opol-red);text-decoration:none;margin:0 20px 20px}
+.news-card>a:hover{color:var(--opol-red-dark);text-decoration:underline}
+.municipal-banner{width:100%;line-height:0;background:var(--opol-red)}
+.municipal-banner img{display:block;width:100%;height:auto;max-height:260px;object-fit:cover;object-position:center}
+.destination-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;padding:clamp(30px,4vw,54px) clamp(22px,5vw,80px);background:#fff}
+.destination-card{height:clamp(110px,13vw,178px);display:flex;align-items:flex-end;justify-content:flex-start;text-align:left;color:#fff;text-decoration:none;border-radius:6px;overflow:hidden;background-image:linear-gradient(0deg,#080806b8 0%,#08080600 65%),url('/opol-tourism/toclone/05-tourism-destination-cards.png');background-repeat:no-repeat;background-size:100% 100%,500% auto;background-position:center,0% center;box-shadow:0 8px 22px #241b151c;position:relative}
+.destination-card span{font-family:var(--opol-sans);font-weight:800;font-size:clamp(12px,1.15vw,16px);line-height:1.12;letter-spacing:.035em;padding:16px;display:block;text-shadow:0 2px 8px #0009}
+.destination-card:hover{transform:translateY(-5px);box-shadow:0 14px 28px #241b152b}
+.destination-1{background-position:center,0% center}.destination-2{background-position:center,25% center}.destination-3{background-position:center,50% center}.destination-4{background-position:center,75% center}.destination-5{background-position:center,100% center}
+.featured-destination{width:100%;line-height:0;background:#15251c;overflow:hidden}
+.featured-destination img{display:block;width:100%;height:clamp(320px,40vw,560px);object-fit:cover;object-position:center}
+.opol-events{background:#f6f2ee}
+.events-grid{max-width:1440px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.event-card{min-width:0;border-radius:7px;overflow:hidden;background:#fff;box-shadow:0 8px 26px #241b1517;color:var(--opol-ink);transition:transform .25s ease,box-shadow .25s ease}
+.event-card:hover{transform:translateY(-5px);box-shadow:0 15px 34px #241b1524}
+.event-photo{height:clamp(175px,19vw,260px);background-image:url('/opol-tourism/toclone/07-upcoming-events.png');background-repeat:no-repeat;background-size:300% auto;background-position-y:0;background-color:#ddd}
+.event-one{background-position-x:0%}.event-two{background-position-x:50%}.event-three{background-position-x:100%}
+.event-caption{padding:19px 20px 21px;position:relative;min-height:110px;border-top:3px solid var(--opol-red)}
+.event-caption h3{font-family:var(--opol-serif);font-size:17px;line-height:1.2;margin:0 0 9px;color:var(--opol-red)}
+.event-caption a{display:inline-block;color:var(--opol-red);font-size:9px;font-weight:800;letter-spacing:.08em;text-decoration:none;margin-top:7px}
+.event-caption a:hover{text-decoration:underline}
+.event-caption time{display:block;color:#8c827a;font-size:10px;font-weight:700;letter-spacing:.04em}
+.opol-footer{background:var(--opol-red-dark);color:#fff}
+.footer-main{min-height:320px;padding:clamp(40px,5vw,70px) clamp(22px,6vw,96px) 38px;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;position:relative;background:linear-gradient(135deg,#b71920,#8f1117)}
+.footer-identity{text-align:left;align-self:center}
+.footer-seal{width:100px;height:100px;margin:0 0 18px;background-size:1800px auto;background-position:-60px -18px;border-width:3px}
+.footer-identity p{font-size:11px;letter-spacing:.12em;margin:0 0 3px}
+.footer-identity h2{font-family:var(--opol-serif);font-size:clamp(25px,3vw,38px);line-height:1;margin:0 0 5px}
+.footer-identity small{font-size:10px;letter-spacing:.15em}
+.emergency-hotlines h2{font-family:var(--opol-serif);font-size:clamp(23px,2.5vw,32px);font-weight:600;margin:0 0 18px}
+.emergency-hotlines dl{margin:0;font-size:12px}
+.emergency-hotlines dl div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid #ffffff35;padding:9px 0}
 .emergency-hotlines dt,.emergency-hotlines dd{margin:0}
-.footer-social{grid-column:2;display:flex;gap:10px;align-items:center;margin-top:-8px}
-.footer-bottom{display:flex;justify-content:space-between;gap:12px;padding:13px 28px;background:#920c10;font-size:10px}
-@media(max-width:700px){.opol-header{padding:10px 14px;align-items:flex-start}.opol-brand{min-width:0}.opol-brand-copy strong{font-size:16px}.opol-brand-copy span{font-size:7px}.opol-brand-copy small{font-size:7px}.opol-seal{width:44px;height:44px}.opol-header-right{margin-left:auto}.opol-social{display:none}.opol-menu-toggle{display:block;background:transparent;border:1px solid rgba(255,255,255,.6);color:#fff;padding:6px 9px;font-size:10px}.opol-nav{display:none;position:absolute;z-index:5;top:70px;right:12px;background:#a90f13;padding:14px;flex-direction:column;align-items:flex-start;box-shadow:0 4px 14px #0003}.opol-nav.is-open{display:flex}.html-hero img{max-height:230px}.section-pad{padding:18px 14px}.section-heading{align-items:flex-start;flex-direction:column}.section-heading h2{font-size:23px}.news-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.news-card{padding:9px;min-height:260px}.news-photo{height:100px;background-size:852px 381px}.news-card h3{font-size:11px}.news-card p{font-size:10px}.municipal-banner{height:110px}.banner-top-art{height:50px;background-size:852px auto;background-position:0 -78px}.banner-bottom-art{height:60px;background-size:852px auto}.destination-strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;padding:18px 12px}.destination-card{height:78px}.featured-destination{height:220px}.featured-top{height:132px;background-size:852px 269px;background-position:0 -108px}.featured-bottom{height:88px;background-size:852px 238px}.events-grid{grid-template-columns:1fr;gap:12px}.event-photo{height:150px}.footer-main{grid-template-columns:1fr;padding:24px 18px;gap:22px}.footer-identity h2{font-size:22px}.emergency-hotlines h2{text-align:center;font-size:19px}.footer-social{grid-column:1;justify-content:center;margin:0}.footer-bottom{flex-direction:column;text-align:center;font-size:9px}.red-button{font-size:10px}}
+.emergency-hotlines dd{font-weight:700;white-space:nowrap}
+.footer-social{grid-column:2;display:flex;gap:14px;align-items:center;margin-top:-30px}
+.footer-bottom{display:flex;justify-content:space-between;gap:16px;padding:17px clamp(22px,6vw,96px);background:#760c11;font-size:10px;letter-spacing:.025em}
+@media(min-width:1500px){.html-home{max-width:1920px;margin:0 auto}.html-hero{height:650px}}
+@media(max-width:900px){.opol-header{padding:14px 22px}.opol-brand{min-width:0}.opol-nav{gap:12px}.opol-nav a{font-size:9px}.opol-social input{width:130px}.news-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.news-photo{height:220px}.destination-strip{grid-template-columns:repeat(3,minmax(0,1fr))}.events-grid{gap:14px}.event-caption{padding:15px}.event-caption h3{font-size:15px}}
+@media(max-width:640px){.opol-header{padding:13px 16px;align-items:center}.opol-brand{gap:10px}.opol-brand-copy span{font-size:7px}.opol-brand-copy strong{font-size:16px}.opol-brand-copy small{font-size:7px}.opol-seal{width:44px;height:44px}.opol-header-right{margin-left:auto}.opol-social{display:none}.opol-menu-toggle{display:block;background:transparent;border:1px solid #ffffffa6;border-radius:3px;color:#fff;padding:9px 11px;font-size:10px;font-weight:800;letter-spacing:.08em}.opol-nav{display:none;position:absolute;z-index:15;top:100%;left:0;right:0;background:var(--opol-red-dark);padding:16px 22px 20px;flex-direction:column;align-items:stretch;gap:0;box-shadow:0 10px 20px #0002}.opol-nav.is-open{display:flex}.opol-nav a{font-size:11px;padding:13px 0;border-bottom:1px solid #ffffff30}.html-hero{height:clamp(260px,78vw,390px)}.html-hero img{object-position:center}.section-pad{padding:42px 18px}.section-heading{align-items:flex-start;flex-direction:column;margin-bottom:22px;gap:16px}.section-heading h2{font-size:30px}.section-heading p{font-size:13px}.news-grid{grid-template-columns:1fr;gap:16px}.news-photo{height:230px}.news-card h3{font-size:18px;min-height:0;margin:17px 17px 10px}.news-card time{margin:0 17px 10px}.news-card p{font-size:13px;margin:0 17px 15px}.news-card>a{margin:0 17px 18px}.municipal-banner img{height:120px;object-fit:cover}.destination-strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:22px 14px}.destination-card{height:112px}.destination-card span{font-size:11px;padding:10px}.destination-card:last-child{grid-column:1/-1;height:135px}.featured-destination img{height:260px;object-fit:cover}.events-grid{grid-template-columns:1fr;gap:16px}.event-photo{height:220px}.event-caption{min-height:0}.footer-main{grid-template-columns:1fr;gap:34px;padding:38px 22px 30px}.footer-identity{text-align:center}.footer-seal{margin:0 auto 16px}.emergency-hotlines h2{text-align:center;font-size:25px}.emergency-hotlines dl{font-size:11px}.emergency-hotlines dl div{align-items:flex-start}.footer-social{grid-column:1;justify-content:center;margin:0}.footer-bottom{flex-direction:column;text-align:center;line-height:1.5;padding:15px 18px}}
+@media(prefers-reduced-motion:reduce){.html-home a,.news-card,.event-card{transition:none}}
