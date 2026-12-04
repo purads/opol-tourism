@@ -379,6 +379,78 @@ dialog{width:min(1080px,calc(100vw - 40px));border:1px solid #bfa77f;border-radi
  .modal-content .program summary{padding:14px 1px}
 }
 
+
+/* Stronger modal program panel: make the White House photo actually visible */
+.modal-content .programs{
+ margin:34px 0 12px;
+ padding:26px 28px 28px;
+ border:1px solid rgba(190,176,155,.62);
+ border-radius:3px;
+ background-color:#eee6d9;
+ background-image:linear-gradient(rgba(248,245,238,.66),rgba(248,245,238,.66)),url('/opol-tourism/images/White%20House.png');
+ background-size:cover;
+ background-position:center 42%;
+ background-repeat:no-repeat;
+}
+.modal-content .program-head{margin-bottom:20px}
+.modal-content .program-head:after{
+ content:"SELECT A PROGRAM TO VIEW ITS OBJECTIVE";
+ margin-left:auto;
+ font:8px/1.4 Georgia,serif;
+ letter-spacing:1.1px;
+ color:#8c7663;
+}
+.modal-content .program{
+ margin:0 0 12px;
+ padding:0 16px;
+ border:1px solid rgba(173,151,125,.58);
+ border-radius:3px;
+ background:rgba(250,247,241,.86);
+ box-shadow:0 2px 7px rgba(69,49,31,.06);
+ transition:background .2s,border-color .2s,box-shadow .2s,transform .2s;
+}
+.modal-content .program:last-child{margin-bottom:0}
+.modal-content .program summary{
+ grid-template-columns:28px minmax(0,1fr) 30px;
+ gap:14px;
+ min-height:66px;
+ padding:18px 2px;
+ cursor:pointer;
+}
+.modal-content .program summary b{font-size:16px;line-height:1.65}
+.modal-content .program summary i{
+ display:grid;
+ place-items:center;
+ width:27px;height:27px;
+ border:1px solid #bda995;
+ border-radius:50%;
+ background:#f7f1e8;
+ font-size:18px;
+ line-height:1;
+ transition:transform .2s,background .2s,color .2s;
+}
+.modal-content .program:hover{
+ border-color:#9b6a61;
+ background:rgba(255,252,247,.97);
+ box-shadow:0 5px 14px rgba(69,49,31,.10);
+ transform:translateY(-1px);
+}
+.modal-content .program:hover summary b{color:#781c25}
+.modal-content .program:hover summary i,
+.modal-content .program[open] summary i{background:#781c25;color:#fff;border-color:#781c25}
+.modal-content .program summary:focus-visible{outline:2px solid #9b3038;outline-offset:3px}
+.modal-content .program[open]{background:rgba(255,252,247,.96);border-color:#9b6a61}
+.modal-content .program .objective{padding:0 38px 22px 44px}
+@media(max-width:760px){
+ .modal-content .programs{margin-top:26px;padding:19px 14px 20px}
+ .modal-content .program-head{margin-bottom:14px}
+ .modal-content .program-head:after{display:none}
+ .modal-content .program{margin-bottom:9px;padding-inline:10px}
+ .modal-content .program summary{grid-template-columns:22px minmax(0,1fr) 28px;gap:10px;min-height:58px;padding:14px 1px}
+ .modal-content .program summary b{font-size:15px;line-height:1.55}
+ .modal-content .program .objective{padding:0 18px 17px 32px}
+}
+
 </style>
   </head>
   <body>
