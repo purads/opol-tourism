@@ -639,6 +639,41 @@ dialog{width:min(1080px,calc(100vw - 40px));border:1px solid #bfa77f;border-radi
  line-height:1.05;
 }
 
+
+/* Framework header refinements: clean seal, stronger type, tighter lower spacing */
+.pillar-heading-layout{
+ margin-top:24px;
+ margin-bottom:26px;
+}
+.pillar-heading-right .pillar-brand{
+ font-size:10px;
+ letter-spacing:1.6px;
+}
+.pillar-heading-right .pillar-brand img{
+ width:68px;
+ height:68px;
+ padding:0;
+ border:0;
+ border-radius:0;
+ background:transparent;
+ box-shadow:none;
+}
+.pillar-heading-right .pillar-brand b{
+ font-size:10.5px;
+ letter-spacing:1.4px;
+}
+.pillar-heading-right>p{
+ font-size:17.5px;
+ line-height:1.6;
+}
+@media(max-width:760px){
+ .pillar-heading-layout{margin-top:18px;margin-bottom:20px;gap:20px}
+ .pillar-heading-right .pillar-brand img{width:56px;height:56px}
+ .pillar-heading-right .pillar-brand{font-size:9.5px}
+ .pillar-heading-right .pillar-brand b{font-size:10px}
+ .pillar-heading-right>p{font-size:15.5px;line-height:1.6}
+}
+
 </style>
   </head>
   <body>
