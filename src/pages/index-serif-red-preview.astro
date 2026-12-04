@@ -570,6 +570,58 @@ dialog{width:min(1080px,calc(100vw - 40px));border:1px solid #bfa77f;border-radi
 [data-theme="dark"] #details #program-list > details.program > summary b{color:#f0e7df}
 [data-theme="dark"] #details #program-list > details.program:hover{background:rgba(64,49,42,.98) !important;border-color:#b16a68 !important}
 
+
+/* Match the approved Flagship Programs card layout */
+#details .modal-content > section.programs{
+ background-color:#f7f2e9 !important;
+ background-image:none !important;
+ margin:38px 0 12px !important;
+ padding:28px 30px 30px !important;
+ border:1px solid #e1d7c8 !important;
+ border-radius:4px;
+}
+#details .modal-content > section.programs > .program-head{
+ margin:0 0 22px !important;
+ padding:0 0 12px;
+ border-bottom:1px solid #ded3c5;
+}
+#details #program-list{display:grid;gap:14px}
+#details #program-list > details.program{
+ display:block;margin:0 !important;padding:0 18px !important;min-height:72px;
+ border:1px solid #d8cbb9 !important;border-radius:5px;
+ background:#fffdf8 !important;
+ box-shadow:0 1px 3px rgba(69,49,31,.035);
+ transition:border-color .18s,box-shadow .18s,background .18s;
+}
+#details #program-list > details.program > summary{
+ display:grid;grid-template-columns:28px minmax(0,1fr) 30px;
+ align-items:center;gap:14px;min-height:70px;padding:16px 0 !important;cursor:pointer;
+}
+#details #program-list > details.program > summary b{font-size:16px;line-height:1.65}
+#details #program-list > details.program > summary i{
+ display:grid;place-items:center;width:28px;height:28px;
+ border:1px solid #bda995;border-radius:50%;background:#f7f1e8;
+}
+#details #program-list > details.program:hover,
+#details #program-list > details.program[open]{
+ border-color:#a66b68 !important;background:#fffaf3 !important;
+ box-shadow:0 4px 12px rgba(69,49,31,.08);
+}
+@media(max-width:760px){
+ #details .modal-content > section.programs{margin-top:28px !important;padding:20px 15px 22px !important}
+ #details .modal-content > section.programs > .program-head{margin-bottom:15px !important}
+ #details #program-list{gap:10px}
+ #details #program-list > details.program{padding:0 11px !important;min-height:60px}
+ #details #program-list > details.program > summary{grid-template-columns:22px minmax(0,1fr) 28px;gap:10px;min-height:58px;padding:13px 0 !important}
+ #details #program-list > details.program > summary b{font-size:15px;line-height:1.55}
+}
+[data-theme="dark"] #details .modal-content > section.programs{background:#292320 !important;border-color:#55483e !important}
+[data-theme="dark"] #details .modal-content > section.programs > .program-head{border-color:#55483e}
+[data-theme="dark"] #details #program-list > details.program{background:#332b26 !important;border-color:#655448 !important}
+[data-theme="dark"] #details #program-list > details.program > summary b{color:#f0e7df}
+[data-theme="dark"] #details #program-list > details.program:hover,
+[data-theme="dark"] #details #program-list > details.program[open]{background:#40312a !important;border-color:#b16a68 !important}
+
 </style>
   </head>
   <body>
