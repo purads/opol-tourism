@@ -1,0 +1,25 @@
+---
+const hotlines = [
+  ['Opol Municipal Police Station', '0935-805-6970'],
+  ['Opol Bureau of Fire Protection', '0975-842-9491'],
+  ['Opol Disaster Risk Reduction Management Office', '0967-906-0758'],
+  ['Opol Ambulance', '0965-899-5309'],
+  ['Marzono 1', '0917-794-8314'],
+];
+---
+<footer class="opol-footer">
+  <div class="footer-main">
+    <div class="footer-identity">
+      <span class="footer-seal" aria-hidden="true"></span>
+      <p>REPUBLIC OF THE PHILIPPINES</p>
+      <h2>MUNICIPALITY OF OPOL</h2>
+      <small>PROVINCE OF MISAMIS ORIENTAL</small>
+    </div>
+    <section class="emergency-hotlines" aria-labelledby="hotline-heading">
+      <h2 id="hotline-heading">EMERGENCY HOTLINES</h2>
+      <dl>{hotlines.map(([label, number]) => <div><dt>{label}</dt><dd>{number}</dd></div>)}</dl>
+    </section>
+    <div class="footer-social" aria-label="Social links"><a href="#facebook">f</a><a href="#youtube">▶</a><a href="#search">⌕</a><input type="search" aria-label="Search" /></div>
+  </div>
+  <div class="footer-bottom"><span>Copyright 2026 Municipality of Opol. All Rights Reserved.</span><span>Managed and Maintained by Opol Municipal Information Office</span></div>
+</footer>

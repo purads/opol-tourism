@@ -1,0 +1,27 @@
+---
+import OpolLayout from '../../layouts/OpolLayout.astro';
+import HtmlHomeHeader from '../../components/html-home/HtmlHomeHeader.astro';
+import NewsSection from '../../components/html-home/NewsSection.astro';
+import DestinationStrip from '../../components/html-home/DestinationStrip.astro';
+import FeaturedDestination from '../../components/html-home/FeaturedDestination.astro';
+import EventsSection from '../../components/html-home/EventsSection.astro';
+import HtmlHomeFooter from '../../components/html-home/HtmlHomeFooter.astro';
+import '../../styles/html-home.css';
+---
+<OpolLayout title="Municipality of Opol | Home (HTML version)">
+  <div class="html-home">
+    <HtmlHomeHeader />
+    <section class="html-hero" aria-label="Opol waterfront">
+      <img src="/opol-tourism/toclone/02-hero-image.png" alt="Aerial view of Opol's waterfront, coastal road and wharf" fetchpriority="high" />
+    </section>
+    <NewsSection />
+    <section class="municipal-banner" aria-label="Municipality of Opol emblem and columns">
+      <div class="banner-top-art" role="img" aria-label="Municipal seal and upper columns artwork"></div>
+      <div class="banner-bottom-art" role="img" aria-label="Lower columns artwork"></div>
+    </section>
+    <DestinationStrip />
+    <FeaturedDestination />
+    <EventsSection />
+    <HtmlHomeFooter />
+  </div>
+</OpolLayout>

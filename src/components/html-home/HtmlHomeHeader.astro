@@ -1,0 +1,37 @@
+---
+const nav = [
+  { label: 'THE MUNICIPALITY', href: '#municipality' },
+  { label: 'NEWS & UPDATES', href: '#news' },
+  { label: 'LEGISLATION', href: '#legislation' },
+  { label: 'SERVICES', href: '#services' },
+];
+---
+<header class="opol-header" id="municipality">
+  <a class="opol-brand" href="/opol-tourism/html-home/" aria-label="Municipality of Opol home">
+    <span class="opol-seal" aria-hidden="true"></span>
+    <span class="opol-brand-copy">
+      <span>REPUBLIC OF THE PHILIPPINES</span>
+      <strong>MUNICIPALITY OF OPOL</strong>
+      <small>PROVINCE OF MISAMIS ORIENTAL</small>
+    </span>
+  </a>
+  <div class="opol-header-right">
+    <div class="opol-social" aria-label="Social and search links">
+      <a href="#facebook" aria-label="Facebook">f</a><a href="#youtube" aria-label="YouTube">▶</a><a href="#search" aria-label="Search">⌕</a>
+      <input id="search" type="search" aria-label="Search" />
+    </div>
+    <button class="opol-menu-toggle" type="button" aria-expanded="false" aria-controls="opol-nav">MENU</button>
+    <nav class="opol-nav" id="opol-nav" aria-label="Main navigation">
+      {nav.map((item) => <a href={item.href}>{item.label}<span aria-hidden="true">⌄</span></a>)}
+    </nav>
+  </div>
+</header>
+<script>
+  const menuButton = document.querySelector('.opol-menu-toggle');
+  const menu = document.querySelector('.opol-nav');
+  menuButton?.addEventListener('click', () => {
+    const expanded = menuButton.getAttribute('aria-expanded') === 'true';
+    menuButton.setAttribute('aria-expanded', String(!expanded));
+    menu?.classList.toggle('is-open', !expanded);
+  });
+</script>
