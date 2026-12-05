@@ -845,6 +845,47 @@ dialog{width:min(1080px,calc(100vw - 40px));border:1px solid #bfa77f;border-radi
  .pillars .pillar-stage:before{height:7px}
 }
 
+
+/* Final measured typography balance for the framework header */
+.pillars .pillar-heading-layout{
+ align-items:center;
+}
+.pillars .pillar-heading-left h2{
+ font-size:clamp(43px,4.6vw,71px);
+ line-height:1.07;
+ letter-spacing:-2.1px;
+}
+.pillars .pillar-heading-left h2 em{
+ letter-spacing:-1.9px;
+}
+.pillars .pillar-heading-right{
+ min-height:0;
+ height:136px;
+ align-self:center;
+ justify-content:space-between;
+ gap:12px;
+}
+.pillars .pillar-heading-right>p{
+ max-width:660px;
+ font-size:clamp(16px,1.05vw,18.5px);
+ line-height:1.7;
+ letter-spacing:0;
+}
+@media(max-width:760px){
+ .pillars .pillar-heading-right{
+  height:auto;
+  align-self:stretch;
+  justify-content:flex-start;
+ }
+ .pillars .pillar-heading-left h2{
+  font-size:clamp(39px,8.6vw,53px);
+  line-height:1.08;
+  letter-spacing:-1.5px;
+ }
+ .pillars .pillar-heading-left h2 em{letter-spacing:-1.3px}
+ .pillars .pillar-heading-right>p{font-size:16px;line-height:1.65}
+}
+
 </style>
   </head>
   <body>
