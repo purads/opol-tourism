@@ -2,25 +2,25 @@
 const title = "Municipality of Opol | Official Tourism Website";
 const news = [
   {
-    image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=700&q=85",
+    image: "/opol-tourism/images/Screenshot_29.png",
     title: "MISAMIS ORIENTAL PROVINCIAL POLICE OFFICE PNP DAY 2026 CELEBRATION",
     date: "25 February 2026",
     excerpt: "Dahang salamat Misamis Oriental Provincial Police Office sa pag-imbita kanako isip Guest Speaker sa PNP Day kagahapon."
   },
   {
-    image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=85",
+    image: "/opol-tourism/images/Screenshot_28.png",
     title: "BEST MUNICIPAL POLICE STATION",
     date: "26 February 2026",
     excerpt: "Congratulations sa atong Opol Municipal Police Station nga gila isip Best Municipal Police Station (Class B) sa entiro Region 10."
   },
   {
-    image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=700&q=85",
+    image: "/opol-tourism/images/Screenshot_27.png",
     title: "ASSISTANCE TO ILIGAN CITY",
     date: "12 February 2026",
     excerpt: "Nagpadayon ang atong pagtambag ug suporta sa Iligan City nga naapektuhan sa Bagyong Basyang. Karong adlawa, nag-road ..."
   },
   {
-    image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=700&q=85",
+    image: "/opol-tourism/images/Screenshot_26.png",
     title: "PUBLIC CONSULTATION ON IRR OF THE R.A. NO. 7875",
     date: "9 February 2026",
     excerpt: "Public consultation on the proposed amendments to the Implementing Rules and Regulations of the National Health Insurance Act of 1995..."
@@ -38,76 +38,854 @@ const events = [
   { name: "STATE OF THE MUNICIPALITY ADDRESS", date: "JUNE 15, 2026", image: "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=900&q=85" },
   { name: "5TH KABAYA FESTIVAL", date: "AUGUST 10 TO SEPTEMBER 3, 2026", image: "https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=900&q=85" }
 ];
+const pillars = [
+{n:"01",name:"Care for All",area:"Social",descriptor:"Social Services and Human Development",symbol:"♡",summary:"No one should be left behind. Not the sick. Not the jobless. Not the youth. This is the heart of Bag-ong Opol—compassion backed by systems that work. We believe that real development is felt most by those who need it most. A caring LGU ensures every Opolanon is seen, served, and supported.",why:"Care for All is our guarantee that progress will be felt by the most vulnerable. When the sick is treated, students are trained, and workers are employed—communities become resilient. We don’t just deliver services—we restore dignity. That is our commitment as a caring and competent LGU.",goal:"Opol is a Technotouch City that touches people with love and opportunity to live happily and provide smart technology for easy access for growth, resilient and development.",programs:[["Kabaya App (Social Services Digitalization Program)","To digitalize and integrate the delivery of social services in the Municipality of Opol through the Kabaya App, ensuring faster, more transparent, and inclusive access to government assistance in support of the Bag-ong Opol vision of a people-centered, digitally empowered, and resilient community"],["Modernize Command Center","To establish a smart and centralized command center that leverages digital systems, data analytics, and interconnectivity to enhance public safety, disaster resilience, and responsive governance"],["Smart Modernization of Schools and Opol Community College (OCC)","To produce job-ready, industry-aware, and opportunity-equipped learners and to become Opol’s Career Launchpad."],["Primary to Secondary Healthcare Facility","To upgrade and modernize health care facilities and equipment and ensure delivery of Quality health care services"]]},
+{n:"02",name:"Grow Smart",area:"Economic",descriptor:"Innovation and Inclusion in Local Economic Development",symbol:"↗",summary:"Opol’s future depends on how we grow—intelligently, inclusively, and with everyone in mind. Whether you farm land, fix appliances, bake kakanin, or run an online shop, this pillar ensures you're not left behind. We are shaping a local economy where dreams are possible, jobs are dignified, and small enterprises are empowered to thrive.",why:"We grow smart when we grow together. We believe in a development that includes the many, not just the few.",goal:"To position Opol as a competitive and investment-ready municipality by modernizing supply chains, strengthening tourism readiness, and accelerating enterprise and job growth.",programs:[["Agrow Opol (Smart Supply Chain Program)","To enhance the competitiveness of Opol’s agriculture and fisheries sectors by modernizing production-to-market systems through smart logistics, digital platforms, and value-chain coordination."],["INVEST Opol: Investment and Tourism Readiness","To position Opol as an investment- and tourism-ready municipality by strengthening enabling infrastructure, streamlining systems and processes, and enhancing destination and business competitiveness"],["Local Enterprise Growth and Job Accelerator Program","To accelerate the growth of local enterprises and generation of quality jobs in Opol by providing targeted support, market linkages, and skills development"]]},
+{n:"03",name:"Build Green",area:"Infrastructure",descriptor:"Resilient Infrastructure for a Livable Opol",symbol:"⌂",summary:"We cannot build blindly. Every road, canal, and structure must be built for safety, for resilience, and for our children’s future. We commit to building with nature, not against it. This pillar ensures that Opol becomes livable, climate-ready, and people-centered.",why:"We don’t just build for today—we build for the long-term safety and livability of our communities. Whether it’s farm-to-market roads or drainage systems, we plan with climate in mind and people at the center.",goal:"To develop green, resilient infrastructure that protects the environment, improves mobility, and supports a livable and sustainable community.",programs:[["Sustainable Climate-Responsive Infrastructure Development Planning","To ensure that all infrastructure in the Municipality of Opol is planned and developed using climate and disaster risk information"],["Smart Eco Building and Public Space Upgrade","To upgrade public buildings and spaces in the Municipality of Opol into smart, energy-efficient, and eco-friendly facilities that enhance safety, accessibility, and quality of life"],["Participatory Planning in Barangay Infrastructure Facilities","To ensure that barangay infrastructure facilities in the Municipality of Opol are planned and prioritized through inclusive and participatory community engagement"]]},
+{n:"04",name:"Protect Nature",area:"Environmental",descriptor:"Sustainable Food Systems and Environmental Stewardship",symbol:"✳",summary:"Nature feeds us, shelters us, and sustains our way of life. When we protect our forests, rivers, seas, and farms, we are not just preserving beauty—we are securing food, livelihoods, and safety for future generations. Bag-ong Opol honors nature as partner, not obstacle, in our journey of development.",why:"Food on our table begins with land and sea. We protect what feeds us—our farms, forests, and fisheries—not just for today but for generations to come.",goal:"To sustainably manage and protect Opol’s natural resources as critical foundations for climate resilience, food security, livelihood generation, and balanced local development.",programs:[["Solid Waste Management Program","To strengthen community-based eco-waste initiatives and enforce programs that protect rivers and coastal areas."],["Comprehensive Land Use Plan","To Develop a Comprehensive Land Use Plan that aligned with food production and conservation needs of the Municipality of Opol"],["Watershed Protection and Waste Water Facility","To safeguard Opol’s watersheds and water bodies through effective wastewater management and ecosystem protection, strengthening climate resilience, reducing flood risks, and supporting sustainable local development"]]},
+{n:"05",name:"Lead Openly",area:"Institutional",descriptor:"Transparent and Accountable Governance",symbol:"◇",summary:"We believe that good governance begins with trust—and trust is built through openness. In Bag-ong Opol, we lead not by command, but by example. We will set the bar for transparency, ethics, and people-centered leadership. When citizens are informed, included, and empowered, governance becomes a shared mission, not a private affair.",why:"People deserve leaders who listen, act with integrity, and work in the light of day. By making government transparent and participatory, we restore trust and make room for real collaboration.",goal:"To build a culture of trust in Bag-ong Opol through open governance, ethical leadership, and empowered citizen participation.",programs:[["Participatory Planning and Budgeting","To institutionalize transparent and inclusive planning and budgeting processes in the Municipality of Opol by actively engaging citizens, CSOs, and stakeholders in decision-making"],["Open Data and Performance Management Framework","To institutionalize open data and performance monitoring systems in the Municipality of Opol to promote transparency, accountability, and evidence-based decision-making"],["Ethics and Performance in Public Service","To strengthen ethical standards, professionalism, and performance accountability in the Municipality of Opol’s public service, fostering trust, integrity, and responsive governance"]]}
+];
 ---
 <!doctype html>
 <html lang="en" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Discover Opol, Misamis Oriental — local news, tourism destinations, events and municipal information." />
+    <meta name="description" content="Discover Opol, Misamis Oriental: community updates, local destinations, Sikyop Falls, events, and the Bag-ong Opol development framework." />
     <meta name="theme-color" content="#bd171b" />
     <title>{title}</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
     <style>
-      :root { color-scheme: light; --red: #bd171b; --red-dark: #a70f14; --ink: #211c1b; --muted: #5e5653; --paper: #fff; --page: #f4f2ef; --line: #e8e2df; --shadow: 0 5px 18px rgb(40 25 20 / 13%); font-family: "Roboto Slab", Georgia, serif; font-synthesis: none; text-rendering: optimizeLegibility; }
+      :root { color-scheme: light; --red: #bd171b; --red-dark: #a70f14; --ink: #211c1b; --muted: #5e5653; --paper: #fff; --page: #f4f2ef; --line: #e8e2df; --shadow: 0 5px 18px rgb(40 25 20 / 13%); font-family: Georgia, "Times New Roman", serif; font-synthesis: none; text-rendering: optimizeLegibility; }
       [data-theme="dark"] { color-scheme: dark; --ink: #f5efec; --muted: #c3b8b2; --paper: #211e1d; --page: #151313; --line: #403936; --shadow: 0 5px 18px rgb(0 0 0 / 35%); }
-      * { box-sizing: border-box; } html { scroll-behavior: smooth; background: var(--page); } body { margin: 0; color: var(--ink); background: var(--page); } a { color: inherit; text-decoration: none; } button { font: inherit; }
+      * { box-sizing: border-box; font-family: Georgia, "Times New Roman", serif !important; } html { scroll-behavior: smooth; background: var(--page); } body { margin: 0; color: var(--ink); background: var(--page); } a { color: inherit; text-decoration: none; } button { font: inherit; }
       .site-shell { width: min(100% - 40px, 1800px); margin: 30px auto; overflow: hidden; border-radius: 12px; background: var(--paper); box-shadow: 0 14px 45px rgb(0 0 0 / 14%); }
       .topbar { min-height: 108px; padding: 18px 42px; display: flex; align-items: center; justify-content: space-between; gap: 32px; background: var(--red); color: #fff; }
       .brand { display: flex; align-items: center; gap: 20px; min-width: 420px; }
       .seal-logo { width: 82px; height: 82px; flex: 0 0 82px; object-fit: contain; display: block; }
       .brand-copy small { display: block; font-size: 13px; letter-spacing: .04em; line-height: 1.3; } .brand-copy strong { display: block; font-size: clamp(22px, 1.8vw, 32px); line-height: 1.05; letter-spacing: -.04em; white-space: nowrap; } .brand-copy span { display: block; font-size: 10px; letter-spacing: .16em; margin-top: 4px; }
       .nav-wrap { display: flex; align-items: center; justify-content: flex-end; gap: 22px; } .socials { display: flex; align-items: center; gap: 14px; } .socials a, .theme-toggle { display: inline-grid; place-items: center; color: white; } .socials svg, .theme-toggle svg { width: 20px; height: 20px; fill: currentColor; } .theme-toggle { width: 36px; height: 36px; border: 1px solid rgb(255 255 255 / 55%); border-radius: 50%; background: transparent; cursor: pointer; }
-      .main-nav { display: flex; align-items: center; gap: clamp(14px, 1.3vw, 28px); font-size: 14px; text-transform: uppercase; white-space: nowrap; } .main-nav a { transition: opacity .2s; } .main-nav a:hover { opacity: .72; } .nav-caret { font-size: 10px; margin-left: 4px; } .search-box { display: flex; align-items: center; height: 34px; width: 190px; border-radius: 6px; background: #fff; color: #777; padding: 0 10px; } .search-box svg { width: 17px; height: 17px; fill: currentColor; flex: 0 0 auto; } .search-box input { width: 100%; border: 0; outline: 0; padding-left: 8px; font: 12px "Roboto Slab", serif; }
+      .main-nav { display: flex; align-items: center; gap: clamp(14px, 1.3vw, 28px); font-size: 14px; text-transform: uppercase; white-space: nowrap; } .main-nav a { transition: opacity .2s; } .main-nav a:hover { opacity: .72; } .nav-caret { font-size: 10px; margin-left: 4px; } .search-box { display: flex; align-items: center; height: 34px; width: 190px; border-radius: 6px; background: #fff; color: #777; padding: 0 10px; } .search-box svg { width: 17px; height: 17px; fill: currentColor; flex: 0 0 auto; } .search-box input { width: 100%; border: 0; outline: 0; padding-left: 8px; font: 12px Georgia, "Times New Roman", serif; }
       .hero { height: clamp(390px, 36vw, 650px); position: relative; overflow: hidden; background: #516a61; } .hero img, .hero video { width: 100%; height: 100%; object-fit: cover; object-position: center 56%; display: block; } .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgb(0 0 0 / 9%), transparent 55%), linear-gradient(0deg, rgb(0 0 0 / 9%), transparent 45%); pointer-events: none; }
       .section { padding: 38px 48px 42px; background: var(--paper); } .section-head { display: flex; justify-content: space-between; align-items: center; gap: 24px; margin-bottom: 28px; } .section-head h2 { margin: 0; color: var(--red); font-size: clamp(30px, 2.2vw, 43px); line-height: 1.1; letter-spacing: -.04em; text-transform: uppercase; } .section-head p { margin: 5px 0 0; font-size: 15px; color: var(--ink); }
       .red-button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; border-radius: 6px; background: var(--red); color: #fff; font-size: 14px; text-transform: uppercase; white-space: nowrap; transition: background .2s, transform .2s; } .red-button:hover { background: var(--red-dark); transform: translateY(-2px); }
       .news-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 26px; } .news-card { min-width: 0; padding: 18px; border: 1px solid var(--line); border-radius: 13px; background: var(--paper); box-shadow: var(--shadow); } .news-card img { width: 100%; height: 205px; display: block; object-fit: cover; border-radius: 4px; } .news-card h3 { min-height: 68px; margin: 18px 0 8px; color: var(--red); font-size: 19px; line-height: 1.12; text-transform: uppercase; letter-spacing: -.025em; } .news-card time { display: block; margin-bottom: 12px; font-size: 14px; } .news-card p { min-height: 76px; margin: 0 0 14px; color: var(--muted); font-size: 14px; line-height: 1.5; } .read-link { color: var(--red); font-size: 13px; text-transform: uppercase; }
       .emblem-banner { height: 360px; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: space-between; padding: 34px 9%; background: var(--red); color: #fff; } .big-seal { width: 230px; height: 230px; object-fit: contain; display: block; position: relative; z-index: 1; } .banner-divider { height: 230px; width: 3px; background: #fff; opacity: .8; } .columns { position: absolute; right: 2%; bottom: -25px; width: 58%; height: 100%; display: flex; align-items: flex-end; justify-content: space-around; } .column { width: 14%; height: 76%; position: relative; border: 7px solid #303238; border-bottom: 0; border-radius: 16px 16px 0 0; background: linear-gradient(90deg,#9aa8b5 0 15%,#f8fafb 25% 60%,#8b9baa 76% 88%,#e8edf1 100%); box-shadow: inset 0 0 0 5px #d2d9df; } .column::before { content: ""; position: absolute; top: -27px; left: -18px; right: -18px; height: 25px; border: 6px solid #303238; background: linear-gradient(#fff,#8b939d); box-shadow: 0 5px 0 #4e535b; } .column::after { content: ""; position: absolute; top: -42px; left: -27px; right: -27px; height: 13px; border: 4px solid #303238; background: #e6e9ed; }
-      .destination-strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; padding: 38px 40px; background: var(--paper); } .destination { height: 175px; position: relative; overflow: hidden; border-radius: 9px; box-shadow: var(--shadow); } .destination img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s; } .destination:hover img { transform: scale(1.06); } .destination::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgb(0 0 0 / 62%), transparent 70%); } .destination strong { position: absolute; z-index: 1; left: 12px; right: 12px; bottom: 14px; color: white; font-family: "Oswald", sans-serif; font-size: clamp(17px, 1.2vw, 23px); line-height: 1.05; text-align: center; text-shadow: 0 2px 4px #000; }
-      .featured { min-height: 610px; position: relative; display: grid; place-items: center; text-align: center; color: #fff; background: #193d2c; overflow: hidden; } .featured img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; } .featured::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgb(0 0 0 / 48%), rgb(0 0 0 / 20%), rgb(0 0 0 / 48%)); } .featured-copy { position: relative; z-index: 1; padding: 48px 20px; text-shadow: 0 3px 10px rgb(0 0 0 / 55%); } .featured-copy span { display: block; font-family: "Oswald", sans-serif; font-size: 36px; font-weight: 700; text-transform: uppercase; } .featured-copy h2 { margin: 0; font-family: "Oswald", sans-serif; font-size: clamp(78px, 8vw, 145px); line-height: .98; font-weight: 700; text-transform: uppercase; } .featured-copy p { margin: 10px 0 28px; font-family: "Oswald", sans-serif; font-size: clamp(27px, 2.5vw, 44px); font-weight: 600; text-transform: uppercase; } .featured-copy .red-button { text-shadow: none; }
+      .destination-strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; padding: 38px 40px; background: var(--paper); } .destination { height: 175px; position: relative; overflow: hidden; border-radius: 9px; box-shadow: var(--shadow); } .destination img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s; } .destination:hover img { transform: scale(1.06); } .destination::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgb(0 0 0 / 62%), transparent 70%); } .destination strong { position: absolute; z-index: 1; left: 12px; right: 12px; bottom: 14px; color: white; font-family: Georgia, "Times New Roman", serif; font-size: clamp(17px, 1.2vw, 23px); line-height: 1.05; text-align: center; text-shadow: 0 2px 4px #000; }
+      .featured { min-height: 610px; position: relative; display: grid; place-items: center; text-align: center; color: #fff; background: #193d2c; overflow: hidden; } .featured img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; } .featured::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgb(0 0 0 / 48%), rgb(0 0 0 / 20%), rgb(0 0 0 / 48%)); } .featured-copy { position: relative; z-index: 1; padding: 48px 20px; text-shadow: 0 3px 10px rgb(0 0 0 / 55%); } .featured-copy span { display: block; font-family: Georgia, "Times New Roman", serif; font-size: 36px; font-weight: 700; text-transform: uppercase; } .featured-copy h2 { margin: 0; font-family: Georgia, "Times New Roman", serif; font-size: clamp(78px, 8vw, 145px); line-height: .98; font-weight: 700; text-transform: uppercase; } .featured-copy p { margin: 10px 0 28px; font-family: Georgia, "Times New Roman", serif; font-size: clamp(27px, 2.5vw, 44px); font-weight: 600; text-transform: uppercase; } .featured-copy .red-button { text-shadow: none; }
       .events-section { padding-bottom: 54px; } .events-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px; } .event-card { position: relative; height: 315px; overflow: hidden; border-radius: 14px; background: var(--red); box-shadow: var(--shadow); color: #fff; } .event-card img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .4s; } .event-card:hover img { transform: scale(1.04); } .event-info { position: absolute; inset: auto 0 0; min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 13px 18px; background: var(--red); } .event-info strong { display: block; font-size: 17px; text-transform: uppercase; } .event-info small { display: block; margin-top: 4px; font-size: 11px; } .event-info a { font-size: 11px; text-transform: uppercase; white-space: nowrap; }
-      .footer { color: #fff; background: #a90f14; } .footer-top { height: 105px; background: #bd171b; } .footer-main { min-height: 450px; position: relative; display: grid; grid-template-columns: 1fr 1.15fr; align-items: center; gap: 60px; padding: 55px 6%; background: linear-gradient(0deg, rgb(155 0 0 / 88%), rgb(174 0 0 / 90%)), url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=70") center/cover; } .footer-brand { display: flex; align-items: center; gap: 26px; } .footer-brand .big-seal { width: 190px; height: 190px; flex: 0 0 190px; } .footer-brand h2 { margin: 0; font-size: 35px; line-height: 1.05; text-transform: uppercase; } .footer-brand p { margin: 8px 0 0; font-size: 13px; letter-spacing: .12em; } .hotlines h2 { margin: 0 0 18px; font-size: 34px; text-transform: uppercase; } .hotline-row { display: flex; justify-content: space-between; gap: 20px; padding: 7px 0; border-bottom: 1px solid rgb(255 255 255 / 25%); font-size: 15px; } .footer-social { display: flex; align-items: center; gap: 18px; margin-top: 22px; } .footer-social a { font-size: 19px; font-weight: 700; } .footer-bottom { display: flex; justify-content: space-between; gap: 24px; padding: 20px 48px; background: #8f0b10; font-size: 13px; }
+      .footer { color: #fff; background: #a90f14; } .footer-top { height: 105px; background: #bd171b; } .footer-main { min-height: 450px; position: relative; display: grid; grid-template-columns: 1fr 1.15fr; align-items: center; gap: 60px; padding: 55px 6%; background: linear-gradient(0deg, rgb(155 0 0 / 76%), rgb(174 0 0 / 76%)), url("/opol-tourism/images/White%20House.png") center 48%/cover no-repeat; } .footer-brand { display: flex; align-items: center; gap: 26px; } .footer-brand .big-seal { width: 190px; height: 190px; flex: 0 0 190px; } .footer-brand h2 { margin: 0; font-size: 35px; line-height: 1.05; text-transform: uppercase; } .footer-brand p { margin: 8px 0 0; font-size: 13px; letter-spacing: .12em; } .hotlines h2 { margin: 0 0 18px; font-size: 34px; text-transform: uppercase; } .hotline-row { display: flex; justify-content: space-between; gap: 20px; padding: 7px 0; border-bottom: 1px solid rgb(255 255 255 / 25%); font-size: 15px; } .footer-social { display: flex; align-items: center; gap: 18px; margin-top: 22px; } .footer-social a { font-size: 19px; font-weight: 700; } .footer-bottom { display: flex; justify-content: space-between; gap: 24px; padding: 20px 48px; background: #3d1016; font-size: 13px; }
       @media (max-width: 1200px) { .site-shell { width: calc(100% - 24px); margin: 12px auto; } .topbar { padding: 16px 22px; flex-wrap: wrap; } .brand { min-width: 0; } .nav-wrap { flex-wrap: wrap; } .main-nav { flex-wrap: wrap; } .news-grid { gap: 14px; } .news-card { padding: 12px; } .news-card img { height: 150px; } .section { padding-inline: 28px; } }
       @media (max-width: 760px) { .site-shell { width: 100%; margin: 0; border-radius: 0; } .topbar { align-items: flex-start; } .brand { gap: 10px; } .seal-logo { width: 58px; height: 58px; flex-basis: 58px; } .brand-copy strong { font-size: 18px; } .brand-copy small, .brand-copy span { font-size: 8px; } .nav-wrap { width: 100%; justify-content: space-between; } .main-nav { gap: 10px; font-size: 10px; } .search-box { width: 120px; } .hero { height: 260px; } .section { padding: 28px 18px; } .section-head { align-items: flex-start; flex-direction: column; } .section-head h2 { font-size: 28px; } .news-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .news-card img { height: 120px; } .news-card h3 { min-height: 0; font-size: 14px; } .news-card p { min-height: 0; } .emblem-banner { height: 210px; padding: 20px; } .big-seal { width: 115px; height: 115px; } .banner-divider { height: 130px; } .columns { width: 58%; } .column { border-width: 3px; } .column::before { left: -7px; right: -7px; height: 15px; top: -16px; border-width: 3px; } .column::after { display: none; } .destination-strip { grid-template-columns: repeat(2, 1fr); padding: 20px; gap: 12px; } .destination { height: 120px; } .featured { min-height: 330px; } .featured-copy span { font-size: 20px; } .featured-copy h2 { font-size: 52px; } .featured-copy p { font-size: 17px; } .events-grid { grid-template-columns: 1fr; } .event-card { height: 240px; } .footer-main { grid-template-columns: 1fr; padding: 35px 24px; gap: 35px; } .footer-brand { flex-wrap: wrap; } .footer-brand .big-seal { width: 120px; height: 120px; flex-basis: 120px; } .footer-brand h2, .hotlines h2 { font-size: 24px; } .footer-bottom { flex-direction: column; padding: 18px 24px; } }
     
-      /* Bag-ong Opol five-pillar framework — integrated homepage section */
-      .framework-section { --fw-red:#bd171b; --fw-line:#cfc5b7; padding:clamp(42px,5.1vw,72px) clamp(24px,5.1vw,92px) 52px; color:var(--ink); background:#f1ece2; }
-      [data-theme="dark"] .framework-section { background:#25211f; --fw-line:#514740; }
-      .framework-heading { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:center; gap:clamp(32px,4.5vw,76px); margin:0 0 34px; }
-      .framework-heading-left h2 { margin:0; color:#211c1b; font-family:Georgia,"Times New Roman",serif; font-size:clamp(48px,5.15vw,76px); font-weight:400; line-height:1.035; letter-spacing:-2.7px; text-transform:none; }
-      .framework-heading-left h2 em { display:block; color:var(--fw-red); font-weight:400; letter-spacing:-2.2px; }
-      [data-theme="dark"] .framework-heading-left h2 { color:#f5efec; }
-      .framework-heading-right { min-width:0; border-left:1px solid var(--fw-line); padding:6px 0 6px clamp(30px,3.5vw,60px); display:flex; flex-direction:column; gap:20px; }
-      .framework-identity { display:flex; align-items:center; gap:18px; }
-      .framework-identity img { width:68px; height:68px; object-fit:contain; flex:none; }
-      .framework-identity-copy { color:#6c6257; font:10px/1.5 Georgia,serif; letter-spacing:1.7px; }
-      .framework-identity-copy strong { display:block; margin-top:2px; color:var(--fw-red); font-size:11px; letter-spacing:1.4px; }
-      [data-theme="dark"] .framework-identity-copy { color:#c3b8b2; }
-      .framework-intro { max-width:620px; margin:0; color:#514a42; font:clamp(16px,1.12vw,18px)/1.65 Georgia,"Times New Roman",serif; }
-      [data-theme="dark"] .framework-intro { color:#d4cbc4; }
-      .framework-stage { position:relative; display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); padding:20px 12px 18px; background:linear-gradient(180deg,#f8f3ea,#eee6da); border:1px solid #d2c5b3; box-shadow:0 12px 25px rgba(65,48,31,.08); }
-      .framework-stage:before { content:""; position:absolute; left:0; right:0; top:0; height:8px; background:#bd171b; border:1px solid #a9141b; box-shadow:0 1px 3px rgba(100,20,24,.16); }
-      [data-theme="dark"] .framework-stage { background:linear-gradient(180deg,#302b28,#25211f); border-color:#514740; }
-      .framework-pillar { --accent:#a86c60; --pale:#f0dcd0; min-width:0; min-height:420px; padding:14px 14px 12px; border:0; border-right:1px solid rgba(75,61,48,.25); background:transparent; display:flex; flex-direction:column; align-items:center; text-align:center; transition:background .2s,transform .2s; }
-      .framework-pillar:nth-child(2){--accent:#a9873e;--pale:#f0e4bf}.framework-pillar:nth-child(3){--accent:#7b9b83;--pale:#dce9d9}.framework-pillar:nth-child(4){--accent:#668e77;--pale:#d8e7d9}.framework-pillar:nth-child(5){--accent:#a77d91;--pale:#eedce4;border-right:0}
-      .framework-pillar:hover { background:rgba(255,255,255,.34); transform:translateY(-3px); }
-      .framework-number { align-self:flex-start; color:#8b7b6b; font-size:9px; letter-spacing:2px; margin:0 0 2px 3px; }
-      .framework-column { height:275px; width:100%; max-width:170px; position:relative; margin:0 auto 14px; display:block; }
-      .framework-capital { position:absolute; top:16px; left:50%; transform:translateX(-50%); width:78%; height:24px; border:5px solid #29292b; background:linear-gradient(#fffdf8,#c7c4bd); box-shadow:0 4px 7px #0002; z-index:2; }
-      .framework-shaft { position:absolute; top:46px; bottom:0; left:50%; transform:translateX(-50%); width:46px; border:5px solid #29292b; background:linear-gradient(90deg,rgba(30,30,31,.24),var(--pale) 20%,#fffaf0 48%,var(--accent) 73%,rgba(30,30,31,.2)); box-shadow:inset 0 0 0 2px rgba(255,255,255,.65),0 5px 9px rgba(40,30,20,.18); }
-      .framework-shaft:before { content:""; position:absolute; inset:9px 7px; background:linear-gradient(90deg,rgba(255,255,255,.25),rgba(255,255,255,.72),rgba(255,255,255,.12)); }
-      .framework-symbol { position:absolute; top:48%; left:50%; transform:translate(-50%,-50%); width:48px; height:48px; border-radius:50%; display:grid; place-items:center; font-size:24px; color:#43352d; background:radial-gradient(circle at 35% 28%,#fffdf5,var(--pale) 68%,var(--accent)); border:1px solid rgba(70,55,40,.25); box-shadow:0 5px 12px rgba(39,31,23,.22),inset 0 1px 2px #fff9; z-index:4; }
-      .framework-base { position:absolute; left:50%; bottom:-4px; transform:translateX(-50%); width:52px; height:16px; border:4px solid #29292b; background:linear-gradient(90deg,var(--accent),#f5e8d3,var(--accent)); }
-      .framework-pillar-name { margin:0 0 7px; color:#211c1b; font:20px/1.2 Georgia,"Times New Roman",serif; }
-      [data-theme="dark"] .framework-pillar-name { color:#f5efec; }
-      .framework-area { min-height:12px; color:#81766c; font:8px/1.4 Arial,sans-serif; letter-spacing:1.2px; }
-      .framework-explore { width:100%; display:flex; justify-content:space-between; align-items:center; border-top:1px solid rgba(85,67,50,.22); padding-top:11px; margin-top:auto; color:#88796b; font:8px Arial,sans-serif; letter-spacing:1.1px; }
-      .framework-explore b { color:#7d2635; font:16px Georgia,serif; }
-      @media(max-width:900px){ .framework-section{padding-inline:24px}.framework-heading{gap:28px}.framework-heading-left h2{font-size:clamp(42px,5.6vw,60px)}.framework-heading-right{padding-left:26px}.framework-pillar{padding-inline:8px}.framework-column{height:235px}.framework-pillar-name{font-size:17px} }
-      @media(max-width:680px){ .framework-section{padding:34px 16px}.framework-heading{grid-template-columns:1fr;gap:22px;margin-bottom:24px}.framework-heading-left h2{font-size:clamp(42px,10vw,58px);letter-spacing:-1.8px}.framework-heading-left h2 em{letter-spacing:-1.5px}.framework-heading-right{border-left:0;border-top:1px solid var(--fw-line);padding:18px 0 0;gap:13px}.framework-identity img{width:56px;height:56px}.framework-identity-copy{font-size:9px}.framework-identity-copy strong{font-size:10px}.framework-intro{font-size:16px;line-height:1.6}.framework-stage{grid-template-columns:repeat(2,minmax(0,1fr));padding:18px 7px 12px}.framework-pillar{min-height:330px;padding:10px 7px;border-right:1px solid rgba(75,61,48,.25)}.framework-pillar:nth-child(2n){border-right:0}.framework-pillar:nth-child(3){border-right:1px solid rgba(75,61,48,.25)}.framework-pillar:nth-child(n+3){border-top:1px solid rgba(75,61,48,.25)}.framework-pillar:last-child{grid-column:1/-1;width:58%;justify-self:center;border-right:0}.framework-column{height:215px}.framework-pillar-name{font-size:17px} }
+/* Version 5 pillar-section treatment */
+.pillars{padding:30px 0 42px;background:#f2ece2}
+.pillars .wrap{width:100%;max-width:none;margin:0;padding:0 clamp(22px,4.4vw,76px);box-sizing:border-box}
+.pillar-brand{display:flex;align-items:center;gap:18px;margin:0 0 28px;color:#75685c;font-size:9px;line-height:1.6;letter-spacing:1.5px}
+.pillar-brand img{width:62px;height:62px;padding:4px;border:1px solid #b9a88f;border-radius:50%;background:#fbf8f1;box-shadow:0 2px 7px #3d30201c;object-fit:contain}
+.pillar-heading{display:flex;align-items:end;justify-content:space-between;gap:32px;margin:0 0 36px}
+.pillar-heading h2{font:normal clamp(40px,4.3vw,68px)/1.01 Georgia,"Times New Roman",serif;letter-spacing:-1.8px;margin:0}
+.pillar-heading h2 em{color:#bd171b}
+.pillar-heading>p{max-width:390px;color:#665d54;font:16px/1.55 Georgia,"Times New Roman",serif;margin:0 0 5px}
+.pillar-stage{position:relative;isolation:isolate;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;padding:36px 12px 30px;border-left:1px solid #d2c5b3;border-right:1px solid #d2c5b3;border-top:0;border-bottom:0;border-radius:0;background:linear-gradient(180deg,#f7f2e9 0%,#eee6da 100%);box-shadow:0 0 0 1px rgba(255,255,255,.45) inset,0 12px 25px rgba(65,48,31,.08);overflow:visible}
+.pillar-stage:before,.pillar-stage:after{content:"";position:absolute;left:0;right:0;height:17px;background:linear-gradient(180deg,#f06a70 0%,#d71936 28%,#a90f2b 58%,#e52b43 78%,#8f1027 100%);border:1px solid #8f1027;box-shadow:0 3px 9px rgba(143,16,39,.34);pointer-events:none;z-index:2}
+.pillar-stage:before{top:0}.pillar-stage:after{bottom:0}
+.pillar{--accent:#a86c60;--pale:#f0dcd0;position:relative;min-width:0;min-height:0;height:470px;padding:10px 18px 14px;border:0;border-right:1px solid rgba(75,61,48,.28);background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,255,255,.23));color:var(--ink);display:flex;flex-direction:column;align-items:center;text-align:center;cursor:pointer;box-shadow:none;transition:background .25s,transform .25s;overflow:visible;z-index:1}
+.pillar:nth-child(2){--accent:#a9873e;--pale:#f0e4bf}.pillar:nth-child(3){--accent:#7b9b83;--pale:#dce9d9}.pillar:nth-child(4){--accent:#668e77;--pale:#d8e7d9}.pillar:nth-child(5){--accent:#a77d91;--pale:#eedce4}
+.pillar:last-child{border-right:0}
+.pillar:hover,.pillar:focus-visible{transform:translateY(-5px);background:linear-gradient(180deg,rgba(255,255,255,.48),rgba(255,255,255,.18));filter:none;outline:none;z-index:3;box-shadow:0 0 0 1px rgba(117,87,59,.12) inset}
+.pillar:focus-visible{outline:2px solid #7d2635;outline-offset:-3px}
+.pillar .number{align-self:flex-start;display:block;color:#8b7b6b;font:10px Georgia,serif;letter-spacing:2px;margin:0 0 5px 3px}
+.pillar .number b{display:none}
+.pillar .column{height:330px;width:100%;max-width:170px;position:relative;display:block;margin:0 auto 20px;filter:none;transition:transform .25s}
+.pillar .capital{position:absolute;top:17px;left:50%;transform:translateX(-50%);width:78px;height:21px;border:5px solid #29292b;background:linear-gradient(#fffdf8,#c7c4bd);z-index:2;box-shadow:0 4px 7px #0002}
+.pillar .capital:before{display:none}.pillar .capital:after{display:none}
+.pillar .capital i{display:none}
+.pillar .shaft{position:absolute;top:49px;bottom:0;left:50%;transform:translateX(-50%);width:46px;max-height:none;flex:none;border:5px solid #29292b;background:linear-gradient(90deg,rgba(30,30,31,.24) 0%,var(--pale) 20%,#fffaf0 48%,var(--accent) 73%,rgba(30,30,31,.20) 100%);box-shadow:inset 0 0 0 2px rgba(255,255,255,.65),0 5px 9px rgba(40,30,20,.18);display:block}
+.pillar .shaft:before{inset:9px 7px;background:linear-gradient(90deg,rgba(255,255,255,.25),rgba(255,255,255,.72),rgba(255,255,255,.12))}
+.pillar .shaft b{position:absolute;top:46%;left:50%;transform:translate(-50%,-50%);width:50px;height:50px;border-radius:50%;display:grid;place-items:center;font:26px Georgia,serif;color:#43352d;background:radial-gradient(circle at 35% 28%,#fffdf5,var(--pale) 68%,var(--accent));border:1px solid rgba(70,55,40,.25);box-shadow:0 5px 12px rgba(39,31,23,.22),inset 0 1px 2px #fff9;z-index:4}
+.pillar .base{position:absolute;left:50%;bottom:-4px;transform:translateX(-50%);width:50px;height:17px;border:4px solid #29292b;background:linear-gradient(90deg,var(--accent),#f5e8d3,var(--accent));box-shadow:0 5px 7px #0002;z-index:2}
+.pillar-name{font:normal 21px/1.2 Georgia,"Times New Roman",serif;text-align:center;position:relative;min-height:0;display:block;margin:0 0 8px}
+.pillar>small{text-align:center;font:8px Arial,sans-serif;letter-spacing:1.3px;color:#81766c;position:relative;min-height:12px}
+.pillar .explore{width:100%;display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(85,67,50,.22);padding-top:12px;margin-top:8px;color:#88796b;font:8px Arial,sans-serif;letter-spacing:1.1px;text-transform:uppercase;position:relative}
+.pillar .explore b{font:16px Georgia,serif;color:#7d2635}
+.pillar:hover .column,.pillar:focus-visible .column{transform:translateY(-2px)}
+@media(max-width:900px){.pillar{padding-inline:10px;height:440px}.pillar .column{height:300px}.pillar-name{font-size:18px}}
+@media(max-width:760px){
+ .pillars{padding:22px 0 30px}.pillars .wrap{padding-inline:18px}
+ .pillar-brand{margin-bottom:25px}.pillar-brand img{width:54px;height:54px}
+ .pillar-heading{display:block;margin:0 0 28px}.pillar-heading h2{font-size:clamp(40px,10vw,58px)}
+ .pillar-heading>p{font-size:15px;line-height:1.55;margin-top:16px}
+ .pillar-stage{grid-template-columns:repeat(2,minmax(0,1fr));padding:28px 8px}
+ .pillar{height:360px;min-height:0;padding:10px 10px 14px}
+ .pillar:nth-child(2n){border-right:0}.pillar:nth-child(3){border-right:1px solid rgba(75,61,48,.28)}
+ .pillar:nth-child(n+3){border-top:1px solid rgba(75,61,48,.28)}
+ .pillar:last-child{grid-column:1/-1;border-right:0;max-width:50%;width:100%;justify-self:center}
+ .pillar .column{height:260px;margin-bottom:14px}.pillar .shaft{width:42px}
+ .pillar-name{font-size:18px}.pillar>small{font-size:7px;letter-spacing:.8px}
+}
+@media(max-width:420px){.pillars .wrap{padding-inline:12px}.pillar{height:330px;padding-inline:5px}.pillar .column{height:235px}.pillar-name{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.pillar,.pillar .column{transition:none!important}}
+
+</style>
+  <style>:root{--wine:#781c25;--dark:#4e141b;--gold:#c6a66c;--ink:#292622;--paper:#f7f4ee;--line:#e2dbd0}
+.wrap{max-width:1180px;margin:auto;padding-left:24px;padding-right:24px}
+.index{font-size:9px;letter-spacing:1.8px;color:#776d62;font-weight:bold}
+.index:first-letter{color:var(--wine)}
+.intro h2,.pillar-heading h2{font:normal clamp(40px,4.5vw,58px)/1.08 Georgia;margin:0;letter-spacing:-1px}
+.intro h2 em,.pillar-heading em{color:var(--wine)}
+.pillars{background:#eee9df;padding:82px 0 72px;position:relative;overflow:hidden}
+.pillars:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 119px,#781c2508 120px)}
+.pillars .wrap{position:relative}
+.pillar-heading{display:flex;justify-content:space-between;align-items:end;gap:40px;margin:32px 0 45px}
+.pillar-heading>p{max-width:320px;color:#70675d;font:15px/1.7 Georgia;margin:0 0 5px}
+.pillar-stage{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;perspective:1200px;position:relative;padding:16px 12px 13px;border:1px solid #d2c5b3;background:linear-gradient(115deg,#f8f4eb 0%,#e9e0d3 24%,#f5f0e7 51%,#e8dfd2 77%,#f5f0e8 100%);box-shadow:0 18px 38px #39261916,inset 0 1px #fff9}
+.pillar-stage:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#fff9,transparent 24%,#8d73500a 80%,#72583b12)}
+.pillar{--stone:#ad8568;--shade:#55342e;--glow:#ead7b9;position:relative;min-width:0;min-height:430px;padding:15px 12px 14px;border:0;border-right:1px solid #bfb19e;background:transparent;color:var(--ink);display:flex;flex-direction:column;align-items:stretch;cursor:pointer;box-shadow:none;transition:transform .38s cubic-bezier(.2,.8,.2,1),background .35s,filter .35s;overflow:visible;z-index:1}
+.pillar:last-child{border-right:0}
+.pillar:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,#fff9,transparent 42%,#7a624014);opacity:0;transition:opacity .35s;pointer-events:none}
+.pillar:hover,.pillar:focus-visible{transform:translateY(-8px);background:linear-gradient(180deg,#fff9,#ffffff20 58%,#a98b6320);filter:drop-shadow(0 12px 12px #39261925);outline:none;z-index:3}
+.pillar:hover:before,.pillar:focus-visible:before{opacity:1}
+.pillar:focus-visible{outline:2px solid var(--wine);outline-offset:-3px}
+.pillar:hover .column,.pillar:focus-visible .column{transform:scale(1.045);filter:drop-shadow(9px 14px 10px #38271842) brightness(1.045)}
+.column{transition:transform .38s cubic-bezier(.2,.8,.2,1),filter .35s}
+.p2{--stone:#b18c4c;--shade:#54452d;--glow:#e9d6a7}
+.p3{--stone:#819083;--shade:#344b43;--glow:#c6d0bd}
+.p4{--stone:#7d997b;--shade:#31503e;--glow:#cbd1a9}
+.p5{--stone:#936d7b;--shade:#4b303d;--glow:#d3b6b5}
+.number{display:flex;justify-content:space-between;font-size:9px;letter-spacing:1.5px;color:#877b6e;position:relative}
+.number b{font-size:17px;color:var(--wine);font-weight:normal}
+.column{height:270px;margin:22px 0 18px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;filter:drop-shadow(7px 9px 7px #38271830);position:relative}
+.capital{height:38px;width:76%;background:linear-gradient(#f4e2c5,var(--glow) 30%,var(--stone) 75%,var(--shade));border:1px solid #59412b38;position:relative;z-index:2;box-shadow:inset 0 5px 5px #ffffff70}
+.capital:before{content:"";position:absolute;left:-8px;right:-8px;top:-8px;height:9px;background:linear-gradient(#fff1d8,var(--stone));border:1px solid #59412b38}
+.capital:after{content:"";position:absolute;left:-4px;right:-4px;bottom:-5px;height:6px;background:var(--shade)}
+.capital i{position:absolute;inset:7px;background:repeating-linear-gradient(90deg,#503b2a25 0 2px,#ffffff30 3px 5px,transparent 6px 12px)}
+.shaft{width:64%;flex:1;max-height:205px;position:relative;background:linear-gradient(90deg,var(--shade),var(--stone) 18%,var(--glow) 43%,#fff0d3 50%,var(--stone) 78%,var(--shade));border-inline:1px solid #59412b38;box-shadow:inset 8px 0 10px #38271930,inset -8px 0 10px #38271930;display:grid;place-items:center}
+.shaft:before{content:"";position:absolute;inset:0 8px;background:repeating-linear-gradient(90deg,#503b2a25 0 2px,#ffffff25 3px 5px,transparent 6px 14px)}
+.shaft b{position:relative;width:48px;height:48px;border:1px solid #62482f55;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#fff0d7,var(--glow) 70%,var(--stone));color:var(--shade);font:30px Georgia;box-shadow:0 3px 8px #2e1b1640}
+.base{width:78%;height:28px;position:relative;z-index:2;background:linear-gradient(90deg,var(--shade),var(--stone) 25%,var(--glow) 50%,var(--stone) 76%,var(--shade));border-top:4px solid #ffffff55}
+.base:after{content:"";position:absolute;left:-7px;right:-7px;bottom:-7px;height:7px;background:linear-gradient(var(--glow),var(--stone))}
+.pillar-name{font:normal clamp(15px,1.45vw,20px)/1.2 Georgia;text-align:center;position:relative;min-height:48px;display:grid;place-items:center}
+.pillar>small{text-align:center;font-size:7px;letter-spacing:1px;color:#877b6e;position:relative}
+.explore{border-top:1px solid #d5cabb;margin-top:auto;padding-top:12px;display:flex;justify-content:space-between;font-size:7px;letter-spacing:1.1px;color:#7d7164;position:relative}
+.explore b{font-size:15px;color:var(--wine);font-weight:normal}
+.caption{display:flex;justify-content:space-between;margin-top:22px;font-size:8px;letter-spacing:1.3px;color:#897e72}
+.closing .wrap>p:not(.eyebrow){font:17px/1.8 Georgia;color:#ded1c4;max-width:520px}
+.closing .wrap>div{font:italic 30px Georgia;color:#d7b98c;margin-top:40px}
+.closing .wrap>div span{color:white}
+dialog{width:min(1020px,calc(100vw - 40px));max-width:none;max-height:88vh;padding:0;border:1px solid #d7c3a5;background:#f8f5ef;color:var(--ink);box-shadow:0 30px 100px #0008;overflow:hidden}
+dialog::backdrop{background:#170d0edb;backdrop-filter:blur(6px)}
+.modal-top{height:54px;background:var(--dark);color:#e3cba9;display:flex;align-items:center;justify-content:space-between;padding:0 24px;font-size:9px;letter-spacing:1.5px}
+.modal-top button{width:34px;height:34px;border:1px solid #ffffff66;border-radius:50%;background:transparent;color:white;font-size:24px;cursor:pointer}
+.modal-layout{display:grid;grid-template-columns:180px 1fr;max-height:calc(88vh - 54px)}
+.modal-layout aside{background:#eee7dc;border-right:1px solid #e1d8cb;padding:28px 18px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:20px}
+.mini-column{height:190px;width:72px;display:flex;flex-direction:column;align-items:center;filter:drop-shadow(5px 7px 5px #38271830)}
+.mini-column i{height:25px;width:70px;background:linear-gradient(#efdfc7,#a17a5e)}
+.mini-column b{flex:1;width:52px;display:grid;place-items:center;background:linear-gradient(90deg,#5d3b32,#e4c8a4 48%,#614036);font:35px Georgia;color:#493027}
+.mini-column span{height:20px;width:70px;background:linear-gradient(#b48a69,#573a31)}
+.modal-layout aside small{text-align:center;font-size:8px;letter-spacing:1.4px;color:#85796d}
+.pager{display:flex;align-items:center;gap:10px;font-size:10px;color:#74695e}
+.pager b{color:var(--wine)}
+.pager button{width:30px;height:30px;border:1px solid #cfc2b2;border-radius:50%;background:transparent;color:var(--wine);cursor:pointer}
+.modal-content{padding:32px 40px 38px;overflow:auto}
+.label{font-size:8px;letter-spacing:1.6px;color:var(--wine);font-weight:bold;margin:0 0 9px}
+.modal-content h2{font:normal clamp(36px,4vw,50px)/1 Georgia;margin:0}
+.descriptor{font:italic 15px Georgia;color:#8a7c6c;margin:10px 0 20px}
+.summary{font:16px/1.75 Georgia;color:#504941;margin:0 0 24px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:24px;border-block:1px solid var(--line);padding:20px 0}
+.two-col section+section{border-left:1px solid var(--line);padding-left:22px}
+.two-col section>p:last-child{font-size:12px;line-height:1.75;color:#625a51;margin:0}
+.programs{margin-top:24px}
+.program-head{display:flex;justify-content:space-between}
+.program-head span{font-size:8px;letter-spacing:1px;color:#918577}
+.program{border-top:1px solid #e4ddd3}
+.program:last-child{border-bottom:1px solid #e4ddd3}
+.program summary{list-style:none;display:grid;grid-template-columns:26px 1fr 20px;gap:10px;align-items:center;padding:13px 0;cursor:pointer}
+.program summary::-webkit-details-marker{display:none}
+.program summary span{font-size:9px;color:#9a8a79}
+.program summary b{font:normal 15px/1.4 Georgia}
+.program summary i{font-style:normal;font-size:17px;color:var(--wine);text-align:center}
+.program[open] summary i{transform:rotate(45deg)}
+.pillars{--wine:#781c25;--dark:#4e141b;--gold:#c6a66c;--ink:#292622;--paper:#f7f4ee;--line:#e2dbd0;background:#eee9df;padding:72px 0 64px;position:relative;overflow:hidden}.pillars:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 119px,#781c2508 120px)}.pillars .wrap{width:100%;max-width:none;margin:0;padding:0 clamp(22px,5vw,88px);box-sizing:border-box;position:relative}.pillars .pillar-stage{width:100%;box-sizing:border-box}.pillars .pillar{min-width:0}.pillar-brand{display:flex;align-items:center;gap:12px;margin-bottom:30px;color:#75695e;font-size:8px;line-height:1.7;letter-spacing:1.3px}.pillar-brand img{width:48px;height:48px;object-fit:contain}.pillar-brand b{color:#781c25}.pillar-stage{padding:16px 12px 13px;border:1px solid #d2c5b3;background:linear-gradient(115deg,#f8f4eb,#e9e0d3 24%,#f5f0e7 51%,#e8dfd2 77%,#f5f0e8);box-shadow:0 18px 38px #39261916,inset 0 1px #fff9}.pillar{border:0;border-right:1px solid #bfb19e;background:transparent;box-shadow:none;transition:transform .38s cubic-bezier(.2,.8,.2,1),background .35s,filter .35s;z-index:1}.pillar:last-child{border-right:0}.pillar:hover,.pillar:focus-visible{transform:translateY(-8px);background:linear-gradient(180deg,#fff9,#ffffff20 58%,#a98b6320);filter:drop-shadow(0 12px 12px #39261925);z-index:3}.pillar:hover .column,.pillar:focus-visible .column{transform:scale(1.045);filter:drop-shadow(9px 14px 10px #38271842) brightness(1.045)}.column{transition:transform .38s cubic-bezier(.2,.8,.2,1),filter .35s}.pillar:focus-visible{outline:2px solid #781c25;outline-offset:-3px}.pillar-name{font-size:clamp(15px,1.45vw,20px)}.number b,.explore b{color:#781c25}.pillar-heading{display:flex;justify-content:space-between;align-items:end;gap:40px;margin:32px 0 45px}.pillar-heading h2{font:normal clamp(40px,4.5vw,58px)/1.08 Georgia;margin:0;letter-spacing:-1px}.pillar-heading h2 em{color:#781c25}.pillar-heading>p{max-width:320px;color:#70675d;font:15px/1.7 Georgia;margin:0 0 5px}.caption{display:flex;justify-content:space-between;margin-top:22px;font-size:8px;letter-spacing:1.3px;color:#897e72}
+dialog{width:min(1020px,calc(100vw - 40px));max-width:none;max-height:88vh;padding:0;border:1px solid #d7c3a5;background:#f8f5ef;color:#292622;box-shadow:0 30px 100px #0008;overflow:hidden}dialog::backdrop{background:#170d0edb;backdrop-filter:blur(6px)}.modal-top{height:54px;background:#4e141b;color:#e3cba9;display:flex;align-items:center;justify-content:space-between;padding:0 24px;font-size:9px;letter-spacing:1.5px}.modal-top button{width:34px;height:34px;border:1px solid #ffffff66;border-radius:50%;background:transparent;color:white;font-size:24px;cursor:pointer}.modal-layout{display:grid;grid-template-columns:180px 1fr;max-height:calc(88vh - 54px)}.modal-layout aside{background:#eee7dc;border-right:1px solid #e1d8cb;padding:28px 18px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:20px}.mini-column{height:190px;width:72px;display:flex;flex-direction:column;align-items:center;filter:drop-shadow(5px 7px 5px #38271830)}.mini-column i{height:25px;width:70px;background:linear-gradient(#efdfc7,#a17a5e)}.mini-column b{flex:1;width:52px;display:grid;place-items:center;background:linear-gradient(90deg,#5d3b32,#e4c8a4 48%,#614036);font:35px Georgia;color:#493027}.mini-column span{height:20px;width:70px;background:linear-gradient(#b48a69,#573a31)}.modal-layout aside small{text-align:center;font-size:8px;letter-spacing:1.4px;color:#85796d}.pager{display:flex;align-items:center;gap:10px;font-size:10px;color:#74695e}.pager b{color:#781c25}.pager button{width:30px;height:30px;border:1px solid #cfc2b2;border-radius:50%;background:transparent;color:#781c25;cursor:pointer}.modal-content{padding:32px 40px 38px;overflow:auto}.label{font-size:8px;letter-spacing:1.6px;color:#781c25;font-weight:bold;margin:0 0 9px}.modal-content h2{font:normal clamp(36px,4vw,50px)/1 Georgia;margin:0}.descriptor{font:italic 15px Georgia;color:#8a7c6c;margin:10px 0 20px}.summary{font:16px/1.75 Georgia;color:#504941;margin:0 0 24px}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:24px;border-block:1px solid #e2dbd0;padding:20px 0}.two-col section+section{border-left:1px solid #e2dbd0;padding-left:22px}.two-col section>p:last-child{font-size:12px;line-height:1.75;color:#625a51;margin:0}.programs{margin-top:24px}.program-head{display:flex;justify-content:space-between}.program-head span{font-size:8px;letter-spacing:1px;color:#918577}.program{border-top:1px solid #e4ddd3}.program:last-child{border-bottom:1px solid #e4ddd3}.program summary{list-style:none;display:grid;grid-template-columns:26px 1fr 20px;gap:10px;align-items:center;padding:13px 0;cursor:pointer}.program summary::-webkit-details-marker{display:none}.program summary span{font-size:9px;color:#9a8a79}.program summary b{font:normal 15px/1.4 Georgia}.program summary i{font-style:normal;font-size:17px;color:#781c25;text-align:center}.program[open] summary i{transform:rotate(45deg)}.objective{padding:0 25px 16px 36px}.objective small{font-size:8px;letter-spacing:1.4px;color:#781c25;font-weight:bold}.objective p{font-size:12px;line-height:1.75;color:#625a51;margin:6px 0 0}
+
+@media(max-width:900px){.pillar-stage{padding:10px 6px}.pillar{padding:13px 8px}.column{height:240px}.pillar-name{font-size:16px}}
+@media(max-width:760px){.pillars{padding:58px 0 48px}.pillar-heading{display:block;margin:25px 0 30px}.pillar-heading>p{margin-top:16px}.pillar-stage{grid-template-columns:repeat(2,minmax(0,1fr));padding:8px 5px}.pillar{min-height:350px;padding:12px 10px}.pillar:nth-child(2n){border-right:0}.pillar:nth-child(3){border-right:1px solid #bfb19e}.pillar:nth-child(n+3){border-top:1px solid #bfb19e}.pillar:last-child{grid-column:1/-1;width:50%;justify-self:center;border-right:0}.column{height:220px}.pillar-name{font-size:18px}.modal-layout{display:block;max-height:calc(100dvh - 54px);overflow:auto}.modal-layout aside{height:70px;display:flex;flex-direction:row;padding:9px 15px;border:0;border-bottom:1px solid #e1d8cb}.mini-column{height:49px;width:25px}.mini-column i{height:7px;width:25px}.mini-column b{width:19px;font-size:13px}.mini-column span{height:7px;width:25px}.modal-layout aside small{font-size:7px;text-align:left}.modal-content{padding:24px 19px 36px}.two-col{grid-template-columns:1fr;gap:16px}.two-col section+section{border-left:0;border-top:1px solid var(--line);padding:16px 0 0}}
+
+/* Refinement: one continuous architectural installation */
+.pillars{padding:clamp(54px,6vw,88px) 0 clamp(48px,5vw,72px);background:linear-gradient(180deg,#f2eee6 0%,#e9e1d5 100%)}
+.pillars:after{content:"";position:absolute;inset:auto 0 0;height:2px;background:#d5cbbd;opacity:.9}
+.pillar-brand{gap:15px;margin-bottom:22px}
+.pillar-brand img{width:58px;height:58px;padding:4px;border:1px solid #c9b99f;border-radius:50%;background:#fbf8f1;box-shadow:0 3px 12px #4a2b1715}
+.pillar-heading{align-items:center;margin:24px 0 34px}
+.pillar-heading h2{font-size:clamp(42px,5vw,68px);line-height:1.02}
+.pillar-heading>p{max-width:390px;font-size:16px}
+.pillar-stage{position:relative;isolation:isolate;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;padding:30px 18px 24px;border:1px solid #b8a78e;border-top:8px solid #9a7959;border-bottom:10px solid #806044;border-radius:3px;background:linear-gradient(180deg,#e8dfd1 0%,#f6f1e8 17%,#e9dfd1 100%);box-shadow:0 22px 40px #39261920,inset 0 2px #fff,inset 0 -4px #5d433021}
+.pillar-stage:before{content:"";position:absolute;z-index:-1;left:0;right:0;top:0;height:13px;background:linear-gradient(180deg,#b65a63 0%,#8f303b 28%,#781c25 58%,#9c3d48 78%,#4e141b 100%);border:1px solid #4e141b;box-shadow:0 3px 9px rgba(78,20,27,.34)}
+.pillar-stage:after{content:"";position:absolute;z-index:-1;left:0;right:0;bottom:0;height:16px;background:linear-gradient(180deg,#f06a70 0%,#d71936 28%,#a90f2b 58%,#e52b43 78%,#8f1027 100%);border:1px solid #8f1027;box-shadow:0 -3px 9px rgba(143,16,39,.34)}
+.pillar{position:relative;min-height:470px;padding:12px 16px 13px;border-right:1px solid #b8a78e;transform:translateY(0);transition:transform .42s cubic-bezier(.2,.8,.2,1),background .35s,filter .35s}
+.pillar:not(:last-child):after{content:"";position:absolute;right:-1px;top:30px;bottom:28px;width:1px;background:linear-gradient(transparent,#b6a58d 15%,#b6a58d 85%,transparent)}
+.pillar:hover,.pillar:focus-visible{transform:translateY(-12px);background:linear-gradient(180deg,#fff9 0%,#ffffff35 55%,#b18d5c25 100%);filter:drop-shadow(0 15px 13px #39261935)}
+.pillar:hover .column,.pillar:focus-visible .column{transform:translateY(-3px) scale(1.065);filter:drop-shadow(10px 16px 12px #38271845) brightness(1.08)}
+.pillar:hover .column .shaft b,.pillar:focus-visible .column .shaft b{transform:scale(1.12);text-shadow:0 3px 10px #fff9}
+.column .shaft b{transition:transform .35s ease,text-shadow .35s ease}
+.pillar:hover .explore,.pillar:focus-visible .explore{letter-spacing:1.8px;color:#5c1720}
+.pillar:hover .explore b,.pillar:focus-visible .explore b{display:inline-block;transform:rotate(45deg) scale(1.2)}
+.explore,.explore b{transition:all .3s ease}
+.pillar-name{line-height:1.2}
+.pillar small{letter-spacing:1.1px}
+.caption{font-size:9px;letter-spacing:1.5px}
+dialog{width:min(1080px,calc(100vw - 40px));border:1px solid #bfa77f;border-radius:4px;box-shadow:0 35px 110px #0009}
+.modal-top{height:60px;padding:0 28px;background:linear-gradient(100deg,#4e141b,#72232b)}
+.modal-top button{transition:background .2s,transform .2s}
+.modal-top button:hover{background:#ffffff20;transform:rotate(90deg)}
+.modal-layout{grid-template-columns:195px 1fr}
+.modal-layout aside{background:linear-gradient(180deg,#f0e8dc,#e8ddcf)}
+.modal-content{padding:clamp(28px,4vw,48px) clamp(24px,5vw,58px)}
+.modal-content h2{font-size:clamp(40px,4.4vw,58px);letter-spacing:-1px}
+.summary{font-size:17px;max-width:850px}
+.two-col{gap:32px;padding:24px 0}
+.two-col section+section{padding-left:30px}
+.two-col section>p:last-child{font-size:13px;line-height:1.8}
+.program summary{padding:16px 0;transition:padding .2s,color .2s}
+.program summary:hover{padding-left:7px;color:#781c25}
+.program summary b{font-size:16px}
+.objective p{font-size:13px;line-height:1.8}
+@media(max-width:1000px){.pillar{padding-inline:10px;min-height:430px}.pillar-stage{padding-inline:10px}.pillar-name{font-size:16px}}
+@media(max-width:760px){
+ .pillars{padding:48px 0 42px}
+ .pillars .wrap{padding-inline:14px}
+ .pillar-brand{margin-bottom:18px}
+ .pillar-brand img{width:48px;height:48px}
+ .pillar-heading{margin:20px 0 24px}
+ .pillar-heading h2{font-size:clamp(38px,10vw,50px)}
+ .pillar-heading>p{font-size:14px;line-height:1.65}
+ .pillar-stage{grid-template-columns:repeat(2,minmax(0,1fr));padding:18px 7px 14px;border-top-width:7px;border-bottom-width:9px}
+ .pillar{min-height:360px;padding:12px 8px;border-right:1px solid #b8a78e}
+ .pillar:nth-child(2n){border-right:0}
+ .pillar:nth-child(3){border-right:1px solid #b8a78e}
+ .pillar:nth-child(n+3){border-top:1px solid #b8a78e}
+ .pillar:last-child{grid-column:1/-1;width:58%;justify-self:center;border-right:0}
+ .column{height:215px}
+ .pillar-name{font-size:17px}
+ .pillar small{font-size:8px}
+ .caption{gap:10px;font-size:7px;line-height:1.5}
+ .modal-top{height:52px;padding:0 16px}
+ .modal-layout{display:block;max-height:calc(100dvh - 52px);overflow:auto}
+ .modal-layout aside{height:64px;position:sticky;top:0;z-index:2;padding:7px 13px;display:flex;flex-direction:row;justify-content:space-between;background:#eee7dc;border-bottom:1px solid #d8cbbb}
+ .mini-column{height:48px;width:25px;flex:0 0 25px}
+ .mini-column i{height:7px;width:25px}.mini-column b{width:19px;font-size:13px}.mini-column span{height:7px;width:25px}
+ .modal-layout aside small{font-size:7px;text-align:left}
+ .modal-content{padding:24px 18px 32px}
+ .two-col{grid-template-columns:1fr;gap:14px;padding:18px 0}
+ .two-col section+section{border-left:0;border-top:1px solid var(--line);padding:16px 0 0}
+}
+@media(max-width:420px){
+ .pillar{min-height:330px;padding-inline:5px}
+ .column{height:190px}
+ .pillar-name{font-size:15px}
+ .pillar:last-child{width:66%}
+ .caption span:last-child{text-align:right}
+}
+
+
+/* Flagship programs: restore breathing room and clearer hierarchy */
+.programs{margin-top:30px;padding-top:2px}
+.program-head{align-items:center;gap:20px;margin-bottom:12px}
+.program-head .label{margin:0}
+.program-head span{font-size:9px;letter-spacing:1.25px;white-space:nowrap}
+.program{border-top:1px solid #ded5c8}
+.program:last-child{border-bottom:1px solid #ded5c8}
+.program summary{grid-template-columns:24px minmax(0,1fr) 24px;gap:14px;padding:17px 4px;line-height:1.5}
+.program summary span{font-size:10px;letter-spacing:.7px;color:#8e7d6b}
+.program summary b{font:normal 16px/1.5 Georgia,"Times New Roman",serif;color:#302923}
+.program summary i{font-size:19px;color:#781c25;transition:transform .2s ease}
+.program[open] summary i{transform:rotate(45deg)}
+.program summary:hover{padding-left:8px;color:#781c25}
+.objective{padding:0 34px 20px 42px}
+.objective small{font-size:9px;letter-spacing:1.5px}
+.objective p{font-size:14px;line-height:1.8;margin-top:8px}
+@media(max-width:760px){
+ .programs{margin-top:24px}
+ .program-head{margin-bottom:9px}
+ .program summary{grid-template-columns:20px minmax(0,1fr) 20px;gap:10px;padding:14px 2px}
+ .program summary b{font-size:15px;line-height:1.45}
+ .objective{padding:0 18px 17px 32px}
+ .objective p{font-size:13px;line-height:1.7}
+}
+
+@media(prefers-reduced-motion:reduce){.pillar,.column,.column .shaft b,.explore,.explore b{transition:none!important}}
+
+  /* Two-column Bag-ong Opol framework heading */
+  .pillar-heading-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,390px);align-items:center;gap:40px;margin:24px 0 34px}
+  .pillar-heading-left h2{font:normal clamp(42px,5vw,68px)/1.02 Georgia,"Times New Roman",serif;letter-spacing:-1.8px;margin:0}
+  .pillar-heading-left h2 em{color:#bd171b}
+  .pillar-heading-right{display:flex;flex-direction:column;justify-content:center;gap:20px}
+  .pillar-heading-right .pillar-brand{display:flex;align-items:center;gap:18px;margin:0;color:#75685c;font-size:9px;line-height:1.6;letter-spacing:1.5px}
+  .pillar-heading-right .pillar-brand img{width:62px;height:62px;padding:4px;border:1px solid #c9b99f;border-radius:50%;background:#fbf8f1;object-fit:contain}
+  .pillar-heading-right .pillar-brand b{color:#bd171b}
+  .pillar-heading-right>p{max-width:390px;margin:0;color:#665d54;font:16px/1.55 Georgia,"Times New Roman",serif}
+  @media(max-width:760px){.pillar-heading-layout{grid-template-columns:1fr;gap:24px;margin:20px 0 24px}.pillar-heading-left h2{font-size:clamp(38px,10vw,50px)}.pillar-heading-right .pillar-brand img{width:48px;height:48px}.pillar-heading-right>p{font-size:14px;line-height:1.65}}
+
+/* Flagship program list: distinct, spacious accordion rows */
+.programs{margin-top:32px}
+.program-head{align-items:center;margin-bottom:16px}
+.program{margin:0 0 9px;padding:0 14px;border:1px solid #e3dbcf;border-radius:3px;background:rgba(255,255,255,.28)}
+.program:last-child{margin-bottom:0;border-bottom:1px solid #e3dbcf}
+.program summary{grid-template-columns:26px minmax(0,1fr) 24px;gap:14px;padding:19px 2px;line-height:1.6}
+.program summary span{font-size:10px;letter-spacing:.8px;color:#94836f}
+.program summary b{font:normal 16px/1.6 Georgia,"Times New Roman",serif;letter-spacing:0;color:#302923}
+.program summary i{font-size:18px;color:#781c25}
+.objective{padding:0 32px 20px 42px}
+.objective p{font-size:14px;line-height:1.85}
+@media(max-width:760px){
+ .programs{margin-top:26px}
+ .program-head{margin-bottom:12px}
+ .program{margin-bottom:8px;padding-inline:10px}
+ .program summary{grid-template-columns:20px minmax(0,1fr) 20px;gap:10px;padding:15px 1px}
+ .program summary b{font-size:15px;line-height:1.55}
+ .objective{padding:0 16px 16px 30px}
+ .objective p{font-size:13px;line-height:1.75}
+}
+
+
+/* White House photo as a restrained architectural texture behind the pillars */
+.pillars{
+ background-image:linear-gradient(rgba(242,238,230,.93),rgba(233,225,213,.93)),url('/opol-tourism/images/White%20House.png');
+ background-size:cover;
+ background-position:center 48%;
+ background-repeat:no-repeat;
+}
+
+
+/* Modal flagship programs: visible but subdued White House image + generous inset */
+.modal-content .programs{
+ margin:30px 0 8px;
+ padding:22px 24px 24px;
+ border-top:1px solid #ded5c8;
+ border-radius:2px;
+ background-image:linear-gradient(rgba(248,245,238,.88),rgba(248,245,238,.88)),url('/opol-tourism/images/White%20House.png');
+ background-size:cover;
+ background-position:center 42%;
+ background-repeat:no-repeat;
+}
+.modal-content .program-head{margin-bottom:16px}
+.modal-content .program{margin:0 0 10px;padding:0 14px;background:rgba(250,247,241,.82);border:1px solid rgba(190,176,155,.62);border-radius:3px}
+.modal-content .program:last-child{margin-bottom:0}
+.modal-content .program summary{padding:17px 2px;line-height:1.6}
+@media(max-width:760px){
+ .modal-content .programs{margin-top:24px;padding:17px 14px 18px}
+ .modal-content .program-head{margin-bottom:12px}
+ .modal-content .program{margin-bottom:8px;padding-inline:9px}
+ .modal-content .program summary{padding:14px 1px}
+}
+
+
+/* Stronger modal program panel: make the White House photo actually visible */
+.modal-content .programs{
+ margin:34px 0 12px;
+ padding:26px 28px 28px;
+ border:1px solid rgba(190,176,155,.62);
+ border-radius:3px;
+ background-color:#eee6d9;
+ background-image:linear-gradient(rgba(248,245,238,.66),rgba(248,245,238,.66)),url('/opol-tourism/images/White%20House.png');
+ background-size:cover;
+ background-position:center 42%;
+ background-repeat:no-repeat;
+}
+.modal-content .program-head{margin-bottom:20px}
+.modal-content .program-head:after{
+ content:"SELECT A PROGRAM TO VIEW ITS OBJECTIVE";
+ margin-left:auto;
+ font:8px/1.4 Georgia,serif;
+ letter-spacing:1.1px;
+ color:#8c7663;
+}
+.modal-content .program{
+ margin:0 0 12px;
+ padding:0 16px;
+ border:1px solid rgba(173,151,125,.58);
+ border-radius:3px;
+ background:rgba(250,247,241,.86);
+ box-shadow:0 2px 7px rgba(69,49,31,.06);
+ transition:background .2s,border-color .2s,box-shadow .2s,transform .2s;
+}
+.modal-content .program:last-child{margin-bottom:0}
+.modal-content .program summary{
+ grid-template-columns:28px minmax(0,1fr) 30px;
+ gap:14px;
+ min-height:66px;
+ padding:18px 2px;
+ cursor:pointer;
+}
+.modal-content .program summary b{font-size:16px;line-height:1.65}
+.modal-content .program summary i{
+ display:grid;
+ place-items:center;
+ width:27px;height:27px;
+ border:1px solid #bda995;
+ border-radius:50%;
+ background:#f7f1e8;
+ font-size:18px;
+ line-height:1;
+ transition:transform .2s,background .2s,color .2s;
+}
+.modal-content .program:hover{
+ border-color:#9b6a61;
+ background:rgba(255,252,247,.97);
+ box-shadow:0 5px 14px rgba(69,49,31,.10);
+ transform:translateY(-1px);
+}
+.modal-content .program:hover summary b{color:#781c25}
+.modal-content .program:hover summary i,
+.modal-content .program[open] summary i{background:#781c25;color:#fff;border-color:#781c25}
+.modal-content .program summary:focus-visible{outline:2px solid #9b3038;outline-offset:3px}
+.modal-content .program[open]{background:rgba(255,252,247,.96);border-color:#9b6a61}
+.modal-content .program .objective{padding:0 38px 22px 44px}
+@media(max-width:760px){
+ .modal-content .programs{margin-top:26px;padding:19px 14px 20px}
+ .modal-content .program-head{margin-bottom:14px}
+ .modal-content .program-head:after{display:none}
+ .modal-content .program{margin-bottom:9px;padding-inline:10px}
+ .modal-content .program summary{grid-template-columns:22px minmax(0,1fr) 28px;gap:10px;min-height:58px;padding:14px 1px}
+ .modal-content .program summary b{font-size:15px;line-height:1.55}
+ .modal-content .program .objective{padding:0 18px 17px 32px}
+}
+
+
+/* Dark mode: pillars and pillar-details modal follow the site theme */
+[data-theme="dark"] .pillars{
+ --ink:#f1e9e2;
+ --paper:#211d1b;
+ --line:#49403a;
+ background-color:#211d1b;
+ background-image:linear-gradient(rgba(25,22,21,.88),rgba(25,22,21,.91)),url('/opol-tourism/images/White%20House.png');
+ color:#f1e9e2;
+}
+[data-theme="dark"] .pillars:before{background:repeating-linear-gradient(0deg,transparent 0 119px,rgba(220,190,160,.045) 120px)}
+[data-theme="dark"] .pillar-heading-left h2,
+[data-theme="dark"] .pillar-heading-right p{color:#f1e9e2}
+[data-theme="dark"] .pillar-heading-left h2 em{color:#d46b70}
+[data-theme="dark"] .pillar-brand{color:#c9b9a9}
+[data-theme="dark"] .pillar-brand img{background:#292320;border-color:#675448}
+[data-theme="dark"] .pillar-stage{background:#211d1b;border-color:#8d2731}
+[data-theme="dark"] .pillar{color:#f1e9e2;border-color:rgba(220,205,185,.22);background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.075))}
+[data-theme="dark"] .pillar-name,
+[data-theme="dark"] .pillar small,
+[data-theme="dark"] .pillar .explore{color:#e8ddd2}
+[data-theme="dark"] .pillar .shaft{filter:brightness(.82) saturate(.8)}
+[data-theme="dark"] .pillar:hover{background:rgba(255,255,255,.09)}
+[data-theme="dark"] dialog#details{background:#211d1b;color:#f1e9e2;border-color:#55473d}
+[data-theme="dark"] .modal-layout aside{background:linear-gradient(180deg,#302824,#26201d);border-color:#51443a;color:#eee4da}
+[data-theme="dark"] .modal-content{background:#211d1b;color:#f1e9e2}
+[data-theme="dark"] .modal-content h2,
+[data-theme="dark"] .modal-content .summary,
+[data-theme="dark"] .two-col section>p:last-child{color:#eee5dc}
+[data-theme="dark"] .descriptor{color:#c2afa0}
+[data-theme="dark"] .two-col{border-color:#4b4039}
+[data-theme="dark"] .two-col section+section{border-color:#4b4039}
+[data-theme="dark"] .modal-content .programs{
+ background-color:#292320;
+ background-image:linear-gradient(rgba(25,22,21,.78),rgba(25,22,21,.82)),url('/opol-tourism/images/White%20House.png');
+ border-color:#55483e;
+}
+[data-theme="dark"] .modal-content .program{
+ background:rgba(49,41,36,.9);
+ border-color:#655448;
+}
+[data-theme="dark"] .modal-content .program summary b{color:#f0e7df}
+[data-theme="dark"] .modal-content .program summary span{color:#c5ad98}
+[data-theme="dark"] .modal-content .program summary i{background:#342a25;color:#e7c9bc;border-color:#786052}
+[data-theme="dark"] .modal-content .program:hover,
+[data-theme="dark"] .modal-content .program[open]{background:rgba(64,49,42,.98);border-color:#b16a68}
+[data-theme="dark"] .modal-content .program:hover summary b{color:#f0b8b5}
+[data-theme="dark"] .modal-content .program:hover summary i,
+[data-theme="dark"] .modal-content .program[open] summary i{background:#a83b43;color:#fff;border-color:#a83b43}
+[data-theme="dark"] .modal-content .program .objective{color:#e8ddd4}
+[data-theme="dark"] .modal-content .program .objective small{color:#d99b96}
+
+
+/* Explicit spacing override for the actual dialog markup */
+#details .modal-content > section.programs{
+ display:block;
+ margin:38px 0 12px !important;
+ padding:28px 30px 30px !important;
+ border:1px solid #d8cbb9 !important;
+ border-radius:4px;
+}
+#details .modal-content > section.programs > .program-head{
+ margin:0 0 22px !important;
+ padding:0 0 12px;
+ border-bottom:1px solid #ded3c5;
+}
+#details #program-list{
+ display:grid;
+ gap:14px;
+}
+#details #program-list > details.program{
+ display:block;
+ margin:0 !important;
+ padding:0 18px !important;
+ min-height:72px;
+ border:1px solid #d8cbb9 !important;
+ border-radius:4px;
+ background:rgba(255,252,247,.88) !important;
+}
+#details #program-list > details.program > summary{
+ display:grid;
+ grid-template-columns:28px minmax(0,1fr) 30px;
+ align-items:center;
+ gap:14px;
+ min-height:70px;
+ padding:16px 0 !important;
+ cursor:pointer;
+}
+#details #program-list > details.program > summary b{
+ font-size:16px;
+ line-height:1.65;
+}
+#details #program-list > details.program > summary i{
+ display:grid;
+ place-items:center;
+ width:28px;height:28px;
+ border:1px solid #bda995;
+ border-radius:50%;
+ background:#f7f1e8;
+}
+#details #program-list > details.program:hover{
+ border-color:#9b6a61 !important;
+ background:#fffaf3 !important;
+ box-shadow:0 5px 14px rgba(69,49,31,.09);
+}
+@media(max-width:760px){
+ #details .modal-content > section.programs{margin-top:28px !important;padding:20px 15px 22px !important}
+ #details .modal-content > section.programs > .program-head{margin-bottom:15px !important}
+ #details #program-list{gap:10px}
+ #details #program-list > details.program{padding:0 11px !important;min-height:60px}
+ #details #program-list > details.program > summary{grid-template-columns:22px minmax(0,1fr) 28px;gap:10px;min-height:58px;padding:13px 0 !important}
+ #details #program-list > details.program > summary b{font-size:15px;line-height:1.55}
+}
+[data-theme="dark"] #details .modal-content > section.programs{border-color:#55483e !important}
+[data-theme="dark"] #details .modal-content > section.programs > .program-head{border-color:#55483e}
+[data-theme="dark"] #details #program-list > details.program{background:rgba(49,41,36,.9) !important;border-color:#655448 !important}
+[data-theme="dark"] #details #program-list > details.program > summary b{color:#f0e7df}
+[data-theme="dark"] #details #program-list > details.program:hover{background:rgba(64,49,42,.98) !important;border-color:#b16a68 !important}
+
+
+/* Match the approved Flagship Programs card layout */
+#details .modal-content > section.programs{
+ background-color:#f7f2e9 !important;
+ background-image:none !important;
+ margin:38px 0 12px !important;
+ padding:28px 30px 30px !important;
+ border:1px solid #e1d7c8 !important;
+ border-radius:4px;
+}
+#details .modal-content > section.programs > .program-head{
+ margin:0 0 22px !important;
+ padding:0 0 12px;
+ border-bottom:1px solid #ded3c5;
+}
+#details #program-list{display:grid;gap:14px}
+#details #program-list > details.program{
+ display:block;margin:0 !important;padding:0 18px !important;min-height:72px;
+ border:1px solid #d8cbb9 !important;border-radius:5px;
+ background:#fffdf8 !important;
+ box-shadow:0 1px 3px rgba(69,49,31,.035);
+ transition:border-color .18s,box-shadow .18s,background .18s;
+}
+#details #program-list > details.program > summary{
+ display:grid;grid-template-columns:28px minmax(0,1fr) 30px;
+ align-items:center;gap:14px;min-height:70px;padding:16px 0 !important;cursor:pointer;
+}
+#details #program-list > details.program > summary b{font-size:16px;line-height:1.65}
+#details #program-list > details.program > summary i{
+ display:grid;place-items:center;width:28px;height:28px;
+ border:1px solid #bda995;border-radius:50%;background:#f7f1e8;
+}
+#details #program-list > details.program:hover,
+#details #program-list > details.program[open]{
+ border-color:#a66b68 !important;background:#fffaf3 !important;
+ box-shadow:0 4px 12px rgba(69,49,31,.08);
+}
+@media(max-width:760px){
+ #details .modal-content > section.programs{margin-top:28px !important;padding:20px 15px 22px !important}
+ #details .modal-content > section.programs > .program-head{margin-bottom:15px !important}
+ #details #program-list{gap:10px}
+ #details #program-list > details.program{padding:0 11px !important;min-height:60px}
+ #details #program-list > details.program > summary{grid-template-columns:22px minmax(0,1fr) 28px;gap:10px;min-height:58px;padding:13px 0 !important}
+ #details #program-list > details.program > summary b{font-size:15px;line-height:1.55}
+}
+[data-theme="dark"] #details .modal-content > section.programs{background:#292320 !important;border-color:#55483e !important}
+[data-theme="dark"] #details .modal-content > section.programs > .program-head{border-color:#55483e}
+[data-theme="dark"] #details #program-list > details.program{background:#332b26 !important;border-color:#655448 !important}
+[data-theme="dark"] #details #program-list > details.program > summary b{color:#f0e7df}
+[data-theme="dark"] #details #program-list > details.program:hover,
+[data-theme="dark"] #details #program-list > details.program[open]{background:#40312a !important;border-color:#b16a68 !important}
+
+
+/* BARABARA-FINAL display font for the Sikyop Falls feature title */
+@font-face{
+ font-family:"BARABARA-FINAL";
+ src:url("/opol-tourism/font/webfonts_BARABARA-FINAL/BARABARA-FINAL.ttf.woff") format("woff");
+ font-style:normal;
+ font-weight:400;
+ font-display:swap;
+}
+.featured-copy h2{
+ font-family:"BARABARA-FINAL",Georgia,serif !important;
+ font-weight:400;
+ letter-spacing:.015em;
+ text-transform:none;
+ line-height:1.05;
+}
+
+
+/* Framework header refinements: clean seal, stronger type, tighter lower spacing */
+.pillar-heading-layout{
+ margin-top:24px;
+ margin-bottom:26px;
+}
+.pillar-heading-right .pillar-brand{
+ font-size:10px;
+ letter-spacing:1.6px;
+}
+.pillar-heading-right .pillar-brand img{
+ width:68px;
+ height:68px;
+ padding:0;
+ border:0;
+ border-radius:0;
+ background:transparent;
+ box-shadow:none;
+}
+.pillar-heading-right .pillar-brand b{
+ font-size:10.5px;
+ letter-spacing:1.4px;
+}
+.pillar-heading-right>p{
+ font-size:17.5px;
+ line-height:1.6;
+}
+@media(max-width:760px){
+ .pillar-heading-layout{margin-top:18px;margin-bottom:20px;gap:20px}
+ .pillar-heading-right .pillar-brand img{width:56px;height:56px}
+ .pillar-heading-right .pillar-brand{font-size:9.5px}
+ .pillar-heading-right .pillar-brand b{font-size:10px}
+ .pillar-heading-right>p{font-size:15.5px;line-height:1.6}
+}
+
+
+/* Match the modal header to the homepage crimson */
+.modal-top{background:#bd171b !important}
+.modal-top button{border-color:rgba(255,255,255,.72)}
+/* White House photograph replaces the stock image in the footer */
+.footer-main{
+ background-image:linear-gradient(0deg,rgba(155,0,0,.76),rgba(174,0,0,.76)),url("/opol-tourism/images/White%20House.png") !important;
+ background-position:center 48%;
+ background-size:cover;
+ background-repeat:no-repeat;
+}
+
+
+/* Approved unified framework header composition */
+.pillars .pillar-heading-layout{
+ display:grid;
+ grid-template-columns:minmax(0,1.02fr) minmax(0,1.18fr);
+ align-items:center;
+ column-gap:clamp(30px,4.2vw,76px);
+ row-gap:24px;
+ margin:30px 0 28px;
+}
+.pillars .pillar-heading-left h2{
+ font-size:clamp(48px,5.5vw,86px);
+ line-height:1.02;
+ letter-spacing:-2.2px;
+}
+.pillars .pillar-heading-right{
+ min-height:150px;
+ justify-content:center;
+ gap:18px;
+ padding-left:clamp(28px,3.2vw,58px);
+ border-left:1px solid #bdae9a;
+}
+.pillars .pillar-heading-right .pillar-brand{
+ gap:22px;
+ font-size:11px;
+ letter-spacing:1.8px;
+ line-height:1.65;
+}
+.pillars .pillar-heading-right .pillar-brand img{
+ flex:0 0 auto;
+ width:82px;
+ height:82px;
+ object-fit:contain;
+}
+.pillars .pillar-heading-right .pillar-brand b{
+ font-size:12px;
+ letter-spacing:1.5px;
+}
+.pillars .pillar-heading-right>p{
+ max-width:760px;
+ font-size:clamp(17px,1.35vw,22px);
+ line-height:1.55;
+}
+.pillars .pillar-stage:before,
+.pillars .pillar-stage:after{
+ height:10px;
+ box-shadow:0 2px 6px rgba(143,16,39,.24);
+}
+.pillars .pillar-stage{
+ padding-top:30px;
+}
+@media(max-width:760px){
+ .pillars .pillar-heading-layout{
+  grid-template-columns:1fr;
+  gap:22px;
+  margin:22px 0 24px;
+ }
+ .pillars .pillar-heading-left h2{
+  font-size:clamp(43px,10vw,60px);
+  letter-spacing:-1.5px;
+ }
+ .pillars .pillar-heading-right{
+  min-height:0;
+  padding:18px 0 0;
+  border-left:0;
+  border-top:1px solid #bdae9a;
+  gap:14px;
+ }
+ .pillars .pillar-heading-right .pillar-brand{gap:14px;font-size:9px}
+ .pillars .pillar-heading-right .pillar-brand img{width:62px;height:62px}
+ .pillars .pillar-heading-right .pillar-brand b{font-size:10px}
+ .pillars .pillar-heading-right>p{font-size:16px;line-height:1.6}
+ .pillars .pillar-stage{padding-top:25px}
+ .pillars .pillar-stage:before,
+ .pillars .pillar-stage:after{height:8px}
+}
+[data-theme="dark"] .pillars .pillar-heading-right{border-color:#655448}
+
+
+/* Final polish based on the rendered header review */
+.pillars .pillar-heading-layout{
+ margin-bottom:18px;
+}
+.pillars .pillar-heading-left h2{
+ font-size:clamp(45px,5.15vw,80px);
+}
+.pillars .pillar-stage{
+ padding-top:26px;
+}
+
+
+/* Refined framework typography and restrained crimson pillar rail */
+.pillars .pillar-heading-layout{
+ column-gap:clamp(34px,4vw,68px);
+ margin-bottom:16px;
+}
+.pillars .pillar-heading-left h2{
+ font-family:Georgia,"Times New Roman",serif;
+ font-size:clamp(44px,4.8vw,74px);
+ line-height:1.06;
+ letter-spacing:-2.6px;
+ font-weight:400;
+}
+.pillars .pillar-heading-left h2 em{
+ letter-spacing:-2.2px;
+}
+.pillars .pillar-heading-right{
+ gap:16px;
+}
+.pillars .pillar-heading-right .pillar-brand{
+ gap:20px;
+ font-size:10px;
+ letter-spacing:1.65px;
+ line-height:1.55;
+ color:#665d52;
+}
+.pillars .pillar-heading-right .pillar-brand b{
+ display:block;
+ margin-top:2px;
+ font-size:11px;
+ letter-spacing:1.45px;
+ line-height:1.45;
+}
+.pillars .pillar-heading-right>p{
+ max-width:700px;
+ margin:0;
+ color:#514a42;
+ font-family:Georgia,"Times New Roman",serif;
+ font-size:clamp(16px,1.18vw,19px);
+ font-weight:400;
+ line-height:1.62;
+ letter-spacing:.005em;
+ text-wrap:pretty;
+}
+.pillars .pillar-stage:before{
+ height:8px;
+ background:linear-gradient(180deg,#c83b45 0%,#bd171b 52%,#a9141b 100%);
+ border:1px solid #a9141b;
+ box-shadow:0 1px 3px rgba(100,20,24,.18);
+}
+.pillars .pillar-stage:after{
+ background:linear-gradient(180deg,#d85a60 0%,#bd171b 55%,#a9141b 100%);
+ border-color:#a9141b;
+ box-shadow:0 -1px 3px rgba(100,20,24,.16);
+}
+@media(max-width:760px){
+ .pillars .pillar-heading-layout{gap:20px;margin-bottom:18px}
+ .pillars .pillar-heading-left h2{
+  font-size:clamp(40px,9vw,55px);
+  line-height:1.08;
+  letter-spacing:-1.6px;
+ }
+ .pillars .pillar-heading-left h2 em{letter-spacing:-1.4px}
+ .pillars .pillar-heading-right .pillar-brand{font-size:9px;letter-spacing:1.2px}
+ .pillars .pillar-heading-right .pillar-brand b{font-size:10px;letter-spacing:1px}
+ .pillars .pillar-heading-right>p{font-size:16px;line-height:1.6}
+ .pillars .pillar-stage:before{height:7px}
+}
+
+
+/* Final measured typography balance for the framework header */
+.pillars .pillar-heading-layout{
+ align-items:center;
+}
+.pillars .pillar-heading-left h2{
+ font-size:clamp(43px,4.6vw,71px);
+ line-height:1.07;
+ letter-spacing:-2.1px;
+}
+.pillars .pillar-heading-left h2 em{
+ letter-spacing:-1.9px;
+}
+.pillars .pillar-heading-right{
+ min-height:0;
+ height:136px;
+ align-self:center;
+ justify-content:space-between;
+ gap:12px;
+}
+.pillars .pillar-heading-right>p{
+ max-width:660px;
+ font-size:clamp(16px,1.05vw,18.5px);
+ line-height:1.7;
+ letter-spacing:0;
+}
+@media(max-width:760px){
+ .pillars .pillar-heading-right{
+  height:auto;
+  align-self:stretch;
+  justify-content:flex-start;
+ }
+ .pillars .pillar-heading-left h2{
+  font-size:clamp(39px,8.6vw,53px);
+  line-height:1.08;
+  letter-spacing:-1.5px;
+ }
+ .pillars .pillar-heading-left h2 em{letter-spacing:-1.3px}
+ .pillars .pillar-heading-right>p{font-size:16px;line-height:1.65}
+}
+
 </style>
   </head>
   <body>
@@ -130,14 +908,25 @@ const events = [
       </header>
       <main id="home">
         <section class="hero" aria-label="Welcome to Opol"><video autoplay muted loop playsinline preload="metadata" poster="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=2200&q=90" aria-label="Aerial video of Opol coastal boardwalk"><source src="/opol-tourism/videos/DRONE-BOARDWALK-CHRISTMAS-TREE.mp4" type="video/mp4" /></video></section>
-        <section class="section" id="news"><div class="section-head"><div><h2>News &amp; Updates</h2><p>Get the latest updates and headlines from Opol, Misamis Oriental, anytime and anywhere.</p></div><a class="red-button" href="#news">Read more articles</a></div><div class="news-grid">{news.map((item) => <article class="news-card"><img src={item.image} alt="" loading="lazy" /><h3>{item.title}</h3><time>{item.date}</time><p>{item.excerpt}</p><a class="read-link" href="#news">Read more</a></article>)}</div></section>
-        <section class="framework-section" id="municipality" aria-labelledby="framework-title"><div class="framework-heading"><div class="framework-heading-left"><h2 id="framework-title">Stand on what <em>matters most.</em></h2></div><div class="framework-heading-right"><div class="framework-identity"><img src="/opol-tourism/images/Municipality%20of%20Opol%20Logo.png" alt="Municipality of Opol official seal" /><div class="framework-identity-copy">THE MUNICIPALITY OF OPOL<strong>BAG-ONG OPOL FRAMEWORK</strong></div></div><p class="framework-intro">Five pillars hold the vision together. Choose any column to explore its commitment, goal, and flagship programs.</p></div></div><div class="framework-stage" aria-label="The five pillars of Bag-ong Opol"><article class="framework-pillar"><span class="framework-number">01</span><span class="framework-column"><span class="framework-capital"></span><span class="framework-shaft"><span class="framework-symbol">♡</span></span><span class="framework-base"></span></span><h3 class="framework-pillar-name">Care for All</h3><small class="framework-area">SOCIAL DEVELOPMENT</small><span class="framework-explore">FIVE PILLARS <b>＋</b></span></article><article class="framework-pillar"><span class="framework-number">02</span><span class="framework-column"><span class="framework-capital"></span><span class="framework-shaft"><span class="framework-symbol">↗</span></span><span class="framework-base"></span></span><h3 class="framework-pillar-name">Grow Smart</h3><small class="framework-area">ECONOMIC DEVELOPMENT</small><span class="framework-explore">FIVE PILLARS <b>＋</b></span></article><article class="framework-pillar"><span class="framework-number">03</span><span class="framework-column"><span class="framework-capital"></span><span class="framework-shaft"><span class="framework-symbol">⌂</span></span><span class="framework-base"></span></span><h3 class="framework-pillar-name">Build Green</h3><small class="framework-area">INFRASTRUCTURE DEVELOPMENT</small><span class="framework-explore">FIVE PILLARS <b>＋</b></span></article><article class="framework-pillar"><span class="framework-number">04</span><span class="framework-column"><span class="framework-capital"></span><span class="framework-shaft"><span class="framework-symbol">✳</span></span><span class="framework-base"></span></span><h3 class="framework-pillar-name">Protect Nature</h3><small class="framework-area">ENVIRONMENTAL DEVELOPMENT</small><span class="framework-explore">FIVE PILLARS <b>＋</b></span></article><article class="framework-pillar"><span class="framework-number">05</span><span class="framework-column"><span class="framework-capital"></span><span class="framework-shaft"><span class="framework-symbol">◇</span></span><span class="framework-base"></span></span><h3 class="framework-pillar-name">Lead Openly</h3><small class="framework-area">INSTITUTIONAL DEVELOPMENT</small><span class="framework-explore">FIVE PILLARS <b>＋</b></span></article></div></section>
+        <section class="section" id="news"><div class="section-head"><div><h2>News &amp; Updates</h2><p>Stay informed with the latest announcements, community stories, and public service updates from the Municipality of Opol.</p></div><a class="red-button" href="#news">View all updates</a></div><div class="news-grid">{news.map((item) => <article class="news-card"><img src={item.image} alt="" loading="lazy" /><h3>{item.title}</h3><time>{item.date}</time><p>{item.excerpt}</p><a class="read-link" href="#news">Read more</a></article>)}</div></section>
+        <section class="pillars" id="pillars"><div class="wrap"><div class="pillar-heading-layout"><div class="pillar-heading-left"><h2>Stand on what<br/><em>matters most.</em></h2></div><div class="pillar-heading-right"><div class="pillar-brand"><img src="/opol-tourism/images/Municipality%20of%20Opol%20Logo.png" alt="Municipality of Opol official seal" /><span>THE MUNICIPALITY OF OPOL<br/><b>BAG-ONG OPOL FRAMEWORK</b></span></div><p>Five pillars guide our shared vision for Opol. Select a column to explore its commitments, goals, and flagship programs.</p></div></div><div class="pillar-stage">{pillars.map((p,i)=><button type="button" class:list={["pillar","p"+(i+1)]} data-pillar={i} aria-haspopup="dialog" aria-label={"Explore pillar "+p.n+": "+p.name}><span class="number">{p.n}<b>↗</b></span><span class="column"><span class="capital"><i></i></span><span class="shaft"><b>{p.symbol}</b></span><span class="base"></span></span><span class="pillar-name">{p.name}</span><small>{p.area.toUpperCase()} DEVELOPMENT</small><span class="explore">EXPLORE PILLAR <b>＋</b></span></button>)}</div></div></section>
         <section class="destination-strip" aria-label="Tourism destinations">{destinations.map((place) => <a class="destination" href="#featured"><img src={place.image} alt="" loading="lazy" /><strong>{place.name}</strong></a>)}</section>
-        <section class="featured" id="featured"><img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=2200&q=90" alt="Waterfall surrounded by lush tropical forest" loading="lazy" /><div class="featured-copy"><span>Wonderful Opol</span><h2>Sikyop Falls</h2><p>Sitio Megdaha, Brgy. Tingalan</p><a class="red-button" href="#events">Visit tourism site</a></div></section>
-        <section class="section events-section" id="events"><div class="section-head"><div><h2>Upcoming Events</h2><p>Get the upcoming events from Opol, Misamis Oriental, anytime and anywhere.</p></div><a class="red-button" href="#events">Read more articles</a></div><div class="events-grid">{events.map((event) => <article class="event-card"><img src={event.image} alt="" loading="lazy" /><div class="event-info"><div><strong>{event.name}</strong><small>{event.date}</small></div><a href="#events">Read more</a></div></article>)}</div></section>
+        <section class="featured" id="featured"><img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=2200&q=90" alt="Waterfall surrounded by lush tropical forest" loading="lazy" /><div class="featured-copy"><span>Wonderful Opol</span><h2>Sikyop Falls</h2><p>Sitio Megdaha, Brgy. Tingalan</p><a class="red-button" href="#events">Explore Sikyop Falls</a></div></section>
+        <section class="section events-section" id="events"><div class="section-head"><div><h2>Upcoming Events</h2><p>Discover festivals, community activities, and important events happening across Opol, Misamis Oriental.</p></div><a class="red-button" href="#events">Read more articles</a></div><div class="events-grid">{events.map((event) => <article class="event-card"><img src={event.image} alt="" loading="lazy" /><div class="event-info"><div><strong>{event.name}</strong><small>{event.date}</small></div><a href="#events">Read more</a></div></article>)}</div></section>
       </main>
+      <dialog id="details" aria-labelledby="modal-title"><div class="modal-top"><span id="modal-kicker">PILLAR 01 / SOCIAL DEVELOPMENT</span><button id="close" aria-label="Close details">×</button></div><div class="modal-layout"><aside><div class="mini-column"><i></i><b id="modal-symbol">♡</b><span></span></div><small>THE FIVE PILLARS<br/>OF BAG-ONG OPOL</small><div class="pager"><button id="prev" aria-label="Previous pillar">←</button><span><b id="modal-number">01</b> / 05</span><button id="next" aria-label="Next pillar">→</button></div></aside><article class="modal-content"><p class="label">THE COMMITMENT</p><h2 id="modal-title">Care for All</h2><p class="descriptor" id="modal-descriptor"></p><p class="summary" id="modal-summary"></p><div class="two-col"><section><p class="label">WHY IT MATTERS TO PEOPLE</p><p id="modal-why"></p></section><section><p class="label">OUR GOAL</p><p id="modal-goal"></p></section></div><section class="programs"><div class="program-head"><p class="label">FLAGSHIP PROGRAMS</p><span id="program-count"></span></div><div id="program-list"></div></section></article></div></dialog>
       <footer class="footer" id="hotlines"><div class="footer-top"></div><div class="footer-main"><div class="footer-brand"><img class="big-seal" src="/opol-tourism/images/Municipality%20of%20Opol%20Logo.png" alt="Municipality of Opol official seal" /><div><p>REPUBLIC OF THE PHILIPPINES</p><h2>Municipality of Opol</h2><p>PROVINCE OF MISAMIS ORIENTAL</p><div class="footer-social"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="YouTube">▶</a><a href="#" aria-label="Search">⌕</a></div></div></div><div class="hotlines"><h2>Emergency Hotlines</h2><div class="hotline-row"><span>Opol Municipal Police Station</span><strong>0935-805-8970</strong></div><div class="hotline-row"><span>Opol Bureau of Fire Protection</span><strong>0975-842-0401</strong></div><div class="hotline-row"><span>Opol Disaster Risk Reduction Management Office</span><strong>0967-805-0573</strong></div><div class="hotline-row"><span>Opol Ambulance</span><strong>0968-899-8309</strong></div><div class="hotline-row"><span>Moreco 1</span><strong>0917-794-8314</strong></div></div></div><div class="footer-bottom"><span>Copyright 2026 Municipality of Opol. All Rights Reserved.</span><span>Managed and Maintained by Opol Municipal Information Office</span></div></footer>
     </div>
+    <script define:vars={{pillars}}>
+const dialog=document.querySelector("#details"), triggers=[...document.querySelectorAll("[data-pillar]")];
+let current=0;
+function render(index){current=(index+pillars.length)%pillars.length;const p=pillars[current];document.querySelector("#modal-kicker").textContent="PILLAR "+p.n+" / "+p.area.toUpperCase()+" DEVELOPMENT";document.querySelector("#modal-title").textContent=p.name;document.querySelector("#modal-descriptor").textContent=p.descriptor;document.querySelector("#modal-summary").textContent=p.summary;document.querySelector("#modal-why").textContent=p.why;document.querySelector("#modal-goal").textContent=p.goal;document.querySelector("#modal-symbol").textContent=p.symbol;document.querySelector("#modal-number").textContent=p.n;document.querySelector("#program-count").textContent=String(p.programs.length).padStart(2,"0")+" PROGRAMS";const list=document.querySelector("#program-list");list.replaceChildren(...p.programs.map((item,i)=>{const d=document.createElement("details");d.className="program";const s=document.createElement("summary"),n=document.createElement("span"),t=document.createElement("b"),plus=document.createElement("i");n.textContent=String(i+1).padStart(2,"0");t.textContent=item[0];plus.textContent="+";s.append(n,t,plus);const body=document.createElement("div"),label=document.createElement("small"),copy=document.createElement("p");body.className="objective";label.textContent="OBJECTIVE";copy.textContent=item[1];body.append(label,copy);d.append(s,body);return d;}));}
+triggers.forEach((b)=>b.addEventListener("click",()=>{render(Number(b.dataset.pillar));dialog.dataset.trigger=b.dataset.pillar;dialog.showModal();document.querySelector("#close").focus();}));
+document.querySelector("#close").addEventListener("click",()=>dialog.close());
+document.querySelector("#prev").addEventListener("click",()=>render(current-1));document.querySelector("#next").addEventListener("click",()=>render(current+1));
+dialog.addEventListener("click",(e)=>{if(e.target===dialog)dialog.close();});
+dialog.addEventListener("close",()=>{const b=triggers[Number(dialog.dataset.trigger||0)];if(b)b.focus();});
+</script>
     <script>
       const toggle = document.querySelector(".theme-toggle");
       toggle?.addEventListener("click", () => { const root = document.documentElement; const dark = root.dataset.theme !== "dark"; root.dataset.theme = dark ? "dark" : "light"; toggle.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode"); });
