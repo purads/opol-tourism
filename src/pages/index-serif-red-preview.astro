@@ -686,6 +686,84 @@ dialog{width:min(1080px,calc(100vw - 40px));border:1px solid #bfa77f;border-radi
  background-repeat:no-repeat;
 }
 
+
+/* Approved unified framework header composition */
+.pillars .pillar-heading-layout{
+ display:grid;
+ grid-template-columns:minmax(0,1.02fr) minmax(0,1.18fr);
+ align-items:center;
+ column-gap:clamp(30px,4.2vw,76px);
+ row-gap:24px;
+ margin:30px 0 28px;
+}
+.pillars .pillar-heading-left h2{
+ font-size:clamp(48px,5.5vw,86px);
+ line-height:1.02;
+ letter-spacing:-2.2px;
+}
+.pillars .pillar-heading-right{
+ min-height:150px;
+ justify-content:center;
+ gap:18px;
+ padding-left:clamp(28px,3.2vw,58px);
+ border-left:1px solid #bdae9a;
+}
+.pillars .pillar-heading-right .pillar-brand{
+ gap:22px;
+ font-size:11px;
+ letter-spacing:1.8px;
+ line-height:1.65;
+}
+.pillars .pillar-heading-right .pillar-brand img{
+ flex:0 0 auto;
+ width:82px;
+ height:82px;
+ object-fit:contain;
+}
+.pillars .pillar-heading-right .pillar-brand b{
+ font-size:12px;
+ letter-spacing:1.5px;
+}
+.pillars .pillar-heading-right>p{
+ max-width:760px;
+ font-size:clamp(17px,1.35vw,22px);
+ line-height:1.55;
+}
+.pillars .pillar-stage:before,
+.pillars .pillar-stage:after{
+ height:10px;
+ box-shadow:0 2px 6px rgba(143,16,39,.24);
+}
+.pillars .pillar-stage{
+ padding-top:30px;
+}
+@media(max-width:760px){
+ .pillars .pillar-heading-layout{
+  grid-template-columns:1fr;
+  gap:22px;
+  margin:22px 0 24px;
+ }
+ .pillars .pillar-heading-left h2{
+  font-size:clamp(43px,10vw,60px);
+  letter-spacing:-1.5px;
+ }
+ .pillars .pillar-heading-right{
+  min-height:0;
+  padding:18px 0 0;
+  border-left:0;
+  border-top:1px solid #bdae9a;
+  gap:14px;
+ }
+ .pillars .pillar-heading-right .pillar-brand{gap:14px;font-size:9px}
+ .pillars .pillar-heading-right .pillar-brand img{width:62px;height:62px}
+ .pillars .pillar-heading-right .pillar-brand b{font-size:10px}
+ .pillars .pillar-heading-right>p{font-size:16px;line-height:1.6}
+ .pillars .pillar-stage{padding-top:25px}
+ .pillars .pillar-stage:before,
+ .pillars .pillar-stage:after{height:8px}
+}
+[data-theme="dark"] .pillars .pillar-heading-right{border-color:#655448}
+
 </style>
   </head>
   <body>
