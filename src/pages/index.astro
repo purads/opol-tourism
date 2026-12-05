@@ -993,22 +993,24 @@ dialog#details::backdrop{
 }
 
 
-/* Modal flagship program spacing and cleaner expanded content */
-dialog#details .modal-content .program summary{
-  grid-template-columns:38px minmax(0,1fr) 20px !important;
-  column-gap:18px !important;
+/* Flagship program number-to-title spacing.
+   This matches the higher-specificity selector used by the card layout above. */
+#details #program-list > details.program > summary{
+  grid-template-columns:42px minmax(0,1fr) 30px !important;
+  column-gap:16px !important;
 }
-dialog#details .modal-content .program summary span{
+#details #program-list > details.program > summary span{
+  display:block;
   text-align:left;
-  padding-left:4px;
+  padding:0 !important;
   letter-spacing:1px;
 }
-dialog#details .modal-content .program .objective{
+#details #program-list > details.program .objective{
   padding-top:2px;
 }
 @media(max-width:760px){
-  dialog#details .modal-content .program summary{
-    grid-template-columns:34px minmax(0,1fr) 20px !important;
+  #details #program-list > details.program > summary{
+    grid-template-columns:36px minmax(0,1fr) 30px !important;
     column-gap:14px !important;
   }
 }
