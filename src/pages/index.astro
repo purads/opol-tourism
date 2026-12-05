@@ -181,6 +181,30 @@ dialog#details .modal-content .program[open] .objective{
   }
 }
 
+
+
+/* Modal flagship rows: separate the sequence number clearly from the program title */
+.modal-content .program summary{
+  grid-template-columns:36px minmax(0,1fr) 30px;
+  column-gap:20px;
+}
+.modal-content .program summary span{
+  display:block;
+  text-align:right;
+  padding-right:4px;
+  font-size:11px;
+  letter-spacing:1px;
+}
+@media(max-width:760px){
+  .modal-content .program summary{
+    grid-template-columns:28px minmax(0,1fr) 28px;
+    column-gap:14px;
+  }
+  .modal-content .program summary span{
+    padding-right:2px;
+  }
+}
+
 </style>
   <style>:root{--wine:#781c25;--dark:#4e141b;--gold:#c6a66c;--ink:#292622;--paper:#f7f4ee;--line:#e2dbd0}
 .wrap{max-width:1180px;margin:auto;padding-left:24px;padding-right:24px}
