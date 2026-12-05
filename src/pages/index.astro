@@ -1002,9 +1002,9 @@ dialog#details::backdrop{
 }
 #details #program-list > details.program > summary span{
   display:block !important;
-  flex:0 0 28px !important;
-  width:28px !important;
-  margin:0 16px 0 0 !important;
+  flex:0 0 auto !important;
+  width:auto !important;
+  margin:0 !important;
   padding:0 !important;
   text-align:left !important;
   letter-spacing:1px;
@@ -1018,13 +1018,7 @@ dialog#details::backdrop{
   margin-left:auto !important;
 }
 #details #program-list > details.program .objective{padding-top:2px}
-@media(max-width:760px){
-  #details #program-list > details.program > summary span{
-    flex-basis:26px !important;
-    width:26px !important;
-    margin-right:12px !important;
-  }
-}
+
 
 </style>
   </head>
@@ -1061,7 +1055,7 @@ dialog#details::backdrop{
     <script define:vars={{pillars}}>
 const dialog=document.querySelector("#details"), triggers=[...document.querySelectorAll("[data-pillar]")];
 let current=0;
-function render(index){current=(index+pillars.length)%pillars.length;const p=pillars[current];document.querySelector("#modal-kicker").textContent="PILLAR "+p.n+" / "+p.area.toUpperCase()+" DEVELOPMENT";document.querySelector("#modal-title").textContent=p.name;document.querySelector("#modal-descriptor").textContent=p.descriptor;document.querySelector("#modal-summary").textContent=p.summary;document.querySelector("#modal-why").textContent=p.why;document.querySelector("#modal-goal").textContent=p.goal;document.querySelector("#modal-symbol").textContent=p.symbol;document.querySelector("#modal-number").textContent=p.n;document.querySelector("#program-count").textContent=String(p.programs.length).padStart(2,"0")+" PROGRAMS";const list=document.querySelector("#program-list");list.replaceChildren(...p.programs.map((item,i)=>{const d=document.createElement("details");d.className="program";const s=document.createElement("summary"),n=document.createElement("span"),t=document.createElement("b"),plus=document.createElement("i");n.textContent=String(i+1).padStart(2,"0");t.textContent=item[0];plus.textContent="+";s.append(n,t,plus);const body=document.createElement("div"),label=document.createElement("small"),copy=document.createElement("p");body.className="objective";copy.textContent=item[1];body.append(copy);d.append(s,body);return d;}));}
+function render(index){current=(index+pillars.length)%pillars.length;const p=pillars[current];document.querySelector("#modal-kicker").textContent="PILLAR "+p.n+" / "+p.area.toUpperCase()+" DEVELOPMENT";document.querySelector("#modal-title").textContent=p.name;document.querySelector("#modal-descriptor").textContent=p.descriptor;document.querySelector("#modal-summary").textContent=p.summary;document.querySelector("#modal-why").textContent=p.why;document.querySelector("#modal-goal").textContent=p.goal;document.querySelector("#modal-symbol").textContent=p.symbol;document.querySelector("#modal-number").textContent=p.n;document.querySelector("#program-count").textContent=String(p.programs.length).padStart(2,"0")+" PROGRAMS";const list=document.querySelector("#program-list");list.replaceChildren(...p.programs.map((item,i)=>{const d=document.createElement("details");d.className="program";const s=document.createElement("summary"),n=document.createElement("span"),t=document.createElement("b"),plus=document.createElement("i");n.innerHTML=String(i+1).padStart(2,"0")+"&nbsp;&nbsp;";t.textContent=item[0];plus.textContent="+";s.append(n,t,plus);const body=document.createElement("div"),label=document.createElement("small"),copy=document.createElement("p");body.className="objective";copy.textContent=item[1];body.append(copy);d.append(s,body);return d;}));}
 triggers.forEach((b)=>b.addEventListener("click",()=>{render(Number(b.dataset.pillar));dialog.dataset.trigger=b.dataset.pillar;dialog.showModal();document.querySelector("#close").focus();}));
 document.querySelector("#close").addEventListener("click",()=>dialog.close());
 document.querySelector("#prev").addEventListener("click",()=>render(current-1));document.querySelector("#next").addEventListener("click",()=>render(current+1));
