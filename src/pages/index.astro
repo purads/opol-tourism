@@ -994,24 +994,35 @@ dialog#details::backdrop{
 
 
 /* Flagship program number-to-title spacing.
-   This matches the higher-specificity selector used by the card layout above. */
+   Use flex so the number has a real, explicit gap before the title. */
 #details #program-list > details.program > summary{
-  grid-template-columns:42px minmax(0,1fr) 30px !important;
-  column-gap:16px !important;
+  display:flex !important;
+  align-items:center !important;
+  gap:0 !important;
 }
 #details #program-list > details.program > summary span{
-  display:block;
-  text-align:left;
+  display:block !important;
+  flex:0 0 28px !important;
+  width:28px !important;
+  margin:0 16px 0 0 !important;
   padding:0 !important;
+  text-align:left !important;
   letter-spacing:1px;
 }
-#details #program-list > details.program .objective{
-  padding-top:2px;
+#details #program-list > details.program > summary b{
+  flex:1 1 auto !important;
+  min-width:0;
 }
+#details #program-list > details.program > summary i{
+  flex:0 0 28px !important;
+  margin-left:auto !important;
+}
+#details #program-list > details.program .objective{padding-top:2px}
 @media(max-width:760px){
-  #details #program-list > details.program > summary{
-    grid-template-columns:36px minmax(0,1fr) 30px !important;
-    column-gap:14px !important;
+  #details #program-list > details.program > summary span{
+    flex-basis:26px !important;
+    width:26px !important;
+    margin-right:12px !important;
   }
 }
 
