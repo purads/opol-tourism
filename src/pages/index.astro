@@ -942,6 +942,31 @@ dialog{width:min(1080px,calc(100vw - 40px));border:1px solid #bfa77f;border-radi
  .pillars .pillar-heading-right>p{font-size:16px;line-height:1.65}
 }
 
+
+/* Keep the pillar dialog in a top-level page layer, outside the clipped site shell */
+dialog#details{
+  position:fixed !important;
+  z-index:2147483000 !important;
+  isolation:isolate;
+  background:#f8f5ef !important;
+  opacity:1 !important;
+}
+dialog#details[open]{
+  display:flex !important;
+}
+dialog#details .modal-layout,
+dialog#details .modal-content{
+  background:#f8f5ef;
+}
+dialog#details::backdrop{
+  background:rgba(20,14,13,.78) !important;
+  backdrop-filter:blur(6px);
+}
+[data-theme="dark"] dialog#details,
+[data-theme="dark"] dialog#details .modal-layout,
+[data-theme="dark"] dialog#details .modal-content{
+  background:#211d1b !important;
+}
 </style>
   </head>
   <body>
@@ -970,9 +995,10 @@ dialog{width:min(1080px,calc(100vw - 40px));border:1px solid #bfa77f;border-radi
         <section class="featured" id="featured"><img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=2200&q=90" alt="Waterfall surrounded by lush tropical forest" loading="lazy" /><div class="featured-copy"><span>Wonderful Opol</span><h2>Sikyop Falls</h2><p>Sitio Megdaha, Brgy. Tingalan</p><a class="red-button" href="#events">Explore Sikyop Falls</a></div></section>
         <section class="section events-section" id="events"><div class="section-head"><div><h2>Upcoming Events</h2><p>Discover festivals, community activities, and important events happening across Opol, Misamis Oriental.</p></div><a class="red-button" href="#events">Read more articles</a></div><div class="events-grid">{events.map((event) => <article class="event-card"><img src={event.image} alt="" loading="lazy" /><div class="event-info"><div><strong>{event.name}</strong><small>{event.date}</small></div><a href="#events">Read more</a></div></article>)}</div></section>
       </main>
-      <dialog id="details" aria-labelledby="modal-title"><div class="modal-top"><span id="modal-kicker">PILLAR 01 / SOCIAL DEVELOPMENT</span><button id="close" aria-label="Close details">×</button></div><div class="modal-layout"><aside><div class="mini-column"><i></i><b id="modal-symbol">♡</b><span></span></div><small>THE FIVE PILLARS<br/>OF BAG-ONG OPOL</small><div class="pager"><button id="prev" aria-label="Previous pillar">←</button><span><b id="modal-number">01</b> / 05</span><button id="next" aria-label="Next pillar">→</button></div></aside><article class="modal-content"><p class="label">THE COMMITMENT</p><h2 id="modal-title">Care for All</h2><p class="descriptor" id="modal-descriptor"></p><p class="summary" id="modal-summary"></p><div class="two-col"><section><p class="label">WHY IT MATTERS TO PEOPLE</p><p id="modal-why"></p></section><section><p class="label">OUR GOAL</p><p id="modal-goal"></p></section></div><section class="programs"><div class="program-head"><p class="label">FLAGSHIP PROGRAMS</p><span id="program-count"></span></div><div id="program-list"></div></section></article></div></dialog>
+
       <footer class="footer" id="hotlines"><div class="footer-top"></div><div class="footer-main"><div class="footer-brand"><img class="big-seal" src="/images/Municipality%20of%20Opol%20Logo.png" alt="Municipality of Opol official seal" /><div><p>REPUBLIC OF THE PHILIPPINES</p><h2>Municipality of Opol</h2><p>PROVINCE OF MISAMIS ORIENTAL</p><div class="footer-social"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="YouTube">▶</a><a href="#" aria-label="Search">⌕</a></div></div></div><div class="hotlines"><h2>Emergency Hotlines</h2><div class="hotline-row"><span>Opol Municipal Police Station</span><strong>0935-805-8970</strong></div><div class="hotline-row"><span>Opol Bureau of Fire Protection</span><strong>0975-842-0401</strong></div><div class="hotline-row"><span>Opol Disaster Risk Reduction Management Office</span><strong>0967-805-0573</strong></div><div class="hotline-row"><span>Opol Ambulance</span><strong>0968-899-8309</strong></div><div class="hotline-row"><span>Moreco 1</span><strong>0917-794-8314</strong></div></div></div><div class="footer-bottom"><span>Copyright 2026 Municipality of Opol. All Rights Reserved.</span><span>Managed and Maintained by Opol Municipal Information Office</span></div></footer>
     </div>
+      <dialog id="details" aria-labelledby="modal-title"><div class="modal-top"><span id="modal-kicker">PILLAR 01 / SOCIAL DEVELOPMENT</span><button id="close" aria-label="Close details">×</button></div><div class="modal-layout"><aside><div class="mini-column"><i></i><b id="modal-symbol">♡</b><span></span></div><small>THE FIVE PILLARS<br/>OF BAG-ONG OPOL</small><div class="pager"><button id="prev" aria-label="Previous pillar">←</button><span><b id="modal-number">01</b> / 05</span><button id="next" aria-label="Next pillar">→</button></div></aside><article class="modal-content"><p class="label">THE COMMITMENT</p><h2 id="modal-title">Care for All</h2><p class="descriptor" id="modal-descriptor"></p><p class="summary" id="modal-summary"></p><div class="two-col"><section><p class="label">WHY IT MATTERS TO PEOPLE</p><p id="modal-why"></p></section><section><p class="label">OUR GOAL</p><p id="modal-goal"></p></section></div><section class="programs"><div class="program-head"><p class="label">FLAGSHIP PROGRAMS</p><span id="program-count"></span></div><div id="program-list"></div></section></article></div></dialog>
     <script define:vars={{pillars}}>
 const dialog=document.querySelector("#details"), triggers=[...document.querySelectorAll("[data-pillar]")];
 let current=0;
