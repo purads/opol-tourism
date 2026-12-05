@@ -126,6 +126,61 @@ const pillars = [
 @media(max-width:420px){.pillars .wrap{padding-inline:12px}.pillar{height:330px;padding-inline:5px}.pillar .column{height:235px}.pillar-name{font-size:16px}}
 @media(prefers-reduced-motion:reduce){.pillar,.pillar .column{transition:none!important}}
 
+
+
+/* Modal scrolling fix: keep the dialog within the viewport and make its content the scroll container */
+dialog#details{
+  display:flex;
+  flex-direction:column;
+  max-height:88dvh;
+  overflow:hidden;
+}
+dialog#details .modal-top{
+  flex:0 0 54px;
+}
+dialog#details .modal-layout{
+  flex:1 1 auto;
+  min-height:0;
+  max-height:none;
+  overflow:hidden;
+}
+dialog#details .modal-content{
+  min-height:0;
+  max-height:100%;
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  scrollbar-gutter:stable;
+}
+dialog#details .modal-content .program[open] .objective{
+  padding-bottom:22px;
+}
+@media(max-width:760px){
+  dialog#details{
+    max-height:calc(100dvh - 24px);
+  }
+  dialog#details .modal-top{
+    flex-basis:52px;
+  }
+  dialog#details .modal-layout{
+    display:block;
+    flex:1 1 auto;
+    min-height:0;
+    max-height:none;
+    overflow-y:auto;
+    overscroll-behavior:contain;
+  }
+  dialog#details .modal-layout aside{
+    position:sticky;
+    top:0;
+    z-index:3;
+  }
+  dialog#details .modal-content{
+    max-height:none;
+    overflow:visible;
+    padding-bottom:36px;
+  }
+}
+
 </style>
   <style>:root{--wine:#781c25;--dark:#4e141b;--gold:#c6a66c;--ink:#292622;--paper:#f7f4ee;--line:#e2dbd0}
 .wrap{max-width:1180px;margin:auto;padding-left:24px;padding-right:24px}
